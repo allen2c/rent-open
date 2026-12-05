@@ -1,0 +1,8 @@
+[project]
+name = "rent-open-routing"
+version = "0.1.0"
+requires-python = ">=3.12"
+dependencies = [
+    "polars>=2.1.0",
+    "r5py>=1.1.7",
+]

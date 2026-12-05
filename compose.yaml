@@ -1,0 +1,16 @@
+# Local dev server in Docker:  docker compose up -d  ->  http://localhost:7368
+# With your own instance dir:  RENT_OPEN_INSTANCE_DIR=/path/to/instance docker compose up -d
+services:
+  web:
+    build: .
+    ports:
+      - "127.0.0.1:${RENT_OPEN_PORT:-7368}:5173" # this machine only: listings carry phone numbers, bookmarks are writable
+    volumes:
+      - .:/app
+      - /app/node_modules # keep the image's Linux node_modules, not the host's
+      - ${RENT_OPEN_INSTANCE_DIR:-.}:/instance
+    environment:
+      RENT_OPEN_INSTANCE_DIR: /instance
+      # optional: point bookmarks at a copy, e.g. /instance/data/bookmarks-sandbox.json
+      RENT_OPEN_BOOKMARKS_PATH: ${RENT_OPEN_BOOKMARKS_PATH:-}
+    restart: unless-stopped

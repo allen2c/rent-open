@@ -1,0 +1,98 @@
+{
+ "fetchedAt": "2026-11-06T23:21:58+0800",
+ "fetchedAtEpoch": 1793978518.141999,
+ "listItem": {
+  "id": 36711,
+  "name": "台北中山-民生東29-1109",
+  "locale": "zh-TW",
+  "address": "台北市中山區民生東一段XX號11樓之1",
+  "premises_use_for": "residential",
+  "room_number": 1,
+  "bathroom_number": 1,
+  "spec": "套房",
+  "size": "7.50 坪 (25 平方公尺)",
+  "size_data": {
+   "size": {
+    "m2": 24.79,
+    "sqm": 7.5,
+    "sq_ft": 266.84
+   },
+   "sell_size": {
+    "m2": null,
+    "sqm": null,
+    "sq_ft": null
+   },
+   "sell_land_size": {
+    "m2": null,
+    "sqm": null,
+    "sq_ft": null
+   }
+  },
+  "rent": "23,000",
+  "thumbnail": "https://img.jgbsmart.com/33/d4/33d470f55c623be3e35ba1940ecf6109.jpeg",
+  "link": "https://www.jgbsmart.com/house/00227P",
+  "isShowVr": false
+ },
+ "detail": {
+  "props": {
+   "address": "\"TW台北市中山區民生東一段XX號11樓之1\"",
+   "community-name": "\"台北中山-民生東29(租客開立收據\\/租金開立差額發票)\"",
+   "rent": "{\n            dollarSign: \"TWD\",\n            amount: \"23,000\",\n        }",
+   "has-included-fees": "true",
+   "gallery": "[{\"img\":\"https:\\/\\/img.jgbsmart.com\\/33\\/d4\\/33d470f55c623be3e35ba1940ecf6109.jpeg\",\"description\":null},{\"img\":\"https:\\/\\/img.jgbsmart.com\\/47\\/03\\/47038a5243cc34fa00c0f52f334dc27a.jpeg\",\"description\":null},{\"img\":\"https:\\/\\/img.jgbsmart.com\\/db\\/82\\/db82d547c9a06bb2a1c5ab824f8ba4f5.jpeg\",\"description\":null},{\"img\":\"https:\\/\\/img.jgbsmart.com\\/64\\/a0\\/64a0acd98d2d7db679578c1449dc665b.jpeg\",\"description\":null},{\"img\":\"https:\\/\\/img.jgbsmart.com\\/0f\\/7e\\/0f7e2cf9477f658cb6658249c9348206.jpeg\",\"description\":null},{\"img\":\"https:\\/\\/img.jgbsmart.com\\/14\\/37\\/14377dab74bbc84f183eb71f5f4f6e31.jpeg\",\"description\":null},{\"img\":\"https:\\/\\/img.jgbsmart.com\\/e8\\/9e\\/e89e7bf6fd062c958685350b74a21130.jpeg\",\"description\":null},{\"img\":\"https:\\/\\/img.jgbsmart.com\\/59\\/89\\/59897107f80518ddb6b14f7f1594851b.jpeg\",\"description\":null},{\"img\":\"https:\\/\\/img.jgbsmart.com\\/39\\/c4\\/39c406afd51b1e81ff64d70cac0ea911.jpeg\",\"description\":null},{\"img\":\"https:\\/\\/img.jgbsmart.com\\/3c\\/3d\\/3c3db19cc5fe6c04710473c30bb6540c.jpeg\",\"description\":null}]",
+   "fees-list": "{\"電費\":{\"unit\":\"meter\",\"amount\":null,\"summer_amount\":null,\"self\":false,\"rent_include\":false,\"is_taxable\":false,\"topup_meter\":false,\"average_price\":\"1\"},\"水費\":{\"unit\":\"meter\",\"amount\":null,\"self\":false,\"rent_include\":true,\"is_taxable\":false,\"topup_meter\":false,\"average_price\":\"0\"},\"瓦斯費\":{\"unit\":\"meter\",\"amount\":null,\"self\":false,\"rent_include\":false,\"is_taxable\":false,\"average_price\":\"0\"},\"網路費\":{\"unit\":\"month\",\"amount\":null,\"self\":false,\"rent_include\":false,\"is_taxable\":false,\"topup_meter\":false,\"average_price\":\"0\"},\"第四台\":{\"unit\":\"month\",\"amount\":null,\"self\":false,\"rent_include\":false,\"is_taxable\":false,\"topup_meter\":false,\"average_price\":\"0\"},\"管理費\":{\"unit\":\"month\",\"amount\":null,\"self\":false,\"rent_include\":false,\"is_taxable\":false,\"topup_meter\":false,\"average_price\":\"0\"},\"車位管理費\":{\"unit\":\"month\",\"amount\":null,\"self\":false,\"rent_include\":false,\"is_taxable\":false,\"average_price\":\"0\"},\"清潔費\":{\"unit\":\"month\",\"amount\":null,\"self\":false,\"rent_include\":false,\"is_taxable\":false,\"average_price\":\"0\"}}",
+   "premises-use-for": "\"residential\"",
+   "floors": "{\n            current: \"11\",\n            total: \"12\",\n        }",
+   "building-type": "\"大樓\"",
+   "pattern": "\"套房\"",
+   "space-type": "\"\"",
+   "layout": "{\n            rooms: 1,\n            bathrooms: 1,\n            seats: 0,\n        }",
+   "size": "\"約 7.50 坪 (24.79 平方公尺)\"",
+   "deposit": "2",
+   "check-in": "{\n            check_in_after_contract: false,\n            check_in_date: \"隨時\",\n            check_in_other: \"\",\n        }",
+   "min-lease-period": "{\n            minLease: 12,\n            minLeaseUnit: \"month\",\n            minLeaseLabel: {\"1\":\"1 個月\",\"3\":\"3 個月\",\"6\":\"6 個月\",\"12\":\"1 年\",\"24\":\"2 年\"},\n        }",
+   "parking-space": "{\n            car: false,\n            scooter: false\n        }",
+   "premises-age": "null",
+   "restrictions": "{\n            identityLimit: {\"student\":true,\"office_worker\":true,\"family\":true,\"male\":true,\"female\":true},\n            cookingLimit: \"y\",\n            petLimit: \"y\",\n            mrt: [{\"line\":\"淡水信義線\",\"stations\":[\"雙連\"]}],\n            trafficAdditional: null,\n            sourceAdditional: null,\n            conventionAdditional: null,\n        }",
+   "estate-direction": "{\n            labelsDirection: {\"a\":\"坐東朝西\",\"b\":\"坐南朝北\",\"c\":\"坐西朝東\",\"d\":\"坐北朝南\",\"e\":\"坐東南朝西北\",\"f\":\"坐東北朝西南\",\"g\":\"坐西南朝東北\",\"h\":\"坐西北朝東南\"},\n            direction: null,\n        }",
+   "is-registration": "\"y\"",
+   "ad-use-for": "\"住家用\"",
+   "fees-amount-list": "{\"電費\":{\"amount\":\"\",\"summer_amount\":\"\"},\"水費\":{\"amount\":\"\",\"summer_amount\":\"\"},\"瓦斯費\":{\"amount\":\"\",\"summer_amount\":\"\"},\"網路費\":{\"amount\":\"\",\"summer_amount\":\"\"},\"第四台\":{\"amount\":\"\",\"summer_amount\":\"\"},\"管理費\":{\"amount\":\"\",\"summer_amount\":\"\"},\"車位管理費\":{\"amount\":\"\",\"summer_amount\":\"\"},\"清潔費\":{\"amount\":\"\",\"summer_amount\":\"\"}}",
+   "common-community-list": "[{\"itemCount\":true,\"itemKey\":\"lift\",\"itemText\":\"電梯\"},{\"itemCount\":true,\"itemKey\":\"package_receiving_services\",\"itemText\":\"代收包裹\"}]",
+   "custom-community-list": "[]",
+   "common-safety-list": "[{\"itemCount\":true,\"itemKey\":\"fire_extinguisher\",\"itemText\":\"滅火器\"},{\"itemCount\":true,\"itemKey\":\"emergency_ladder\",\"itemText\":\"逃生梯\"},{\"itemCount\":true,\"itemKey\":\"smoke_detector\",\"itemText\":\"煙霧警報器\"}]"
+  },
+  "spaces": [
+   {
+    "space-title": "\"房間\"",
+    "space-count": "1",
+    "furniture-list": "[{\"itemCount\":\"1\",\"itemKey\":\"double_bed\",\"itemText\":\"雙人床\"},{\"itemCount\":\"1\",\"itemKey\":\"closet\",\"itemText\":\"衣櫃\"},{\"itemCount\":\"1\",\"itemKey\":\"table\",\"itemText\":\"桌子\"},{\"itemCount\":\"1\",\"itemKey\":\"chair\",\"itemText\":\"椅子\"},{\"itemCount\":\"1\",\"itemKey\":\"sofa\",\"itemText\":\"沙發\"},{\"itemCount\":\"1\",\"itemKey\":\"kitchen_table\",\"itemText\":\"流理臺\"},{\"itemCount\":\"1\",\"itemKey\":\"curtain\",\"itemText\":\"窗簾組\"}]",
+    "appliance-list": "[{\"itemCount\":\"1\",\"itemKey\":\"TV\",\"itemText\":\"電視\"},{\"itemCount\":\"1\",\"itemKey\":\"air_conditioner\",\"itemText\":\"冷氣\"},{\"itemCount\":\"1\",\"itemKey\":\"internet\",\"itemText\":\"網路\"},{\"itemCount\":\"1\",\"itemKey\":\"cableTV\",\"itemText\":\"第四台\"},{\"itemCount\":\"1\",\"itemKey\":\"refrigerator\",\"itemText\":\"冰箱\"},{\"itemCount\":\"3\",\"itemKey\":\"remote_control\",\"itemText\":\"遙控器\"}]",
+    "custom-list": "[]"
+   },
+   {
+    "space-title": "\"衛浴\"",
+    "space-count": "1",
+    "furniture-list": "[{\"itemCount\":\"1\",\"itemKey\":\"seperate_bathroom_toilet\",\"itemText\":\"乾濕分離\"},{\"itemCount\":\"1\",\"itemKey\":\"sitting_toilet\",\"itemText\":\"坐式馬桶\"},{\"itemCount\":\"1\",\"itemKey\":\"washstand\",\"itemText\":\"洗手台\"}]",
+    "appliance-list": "[{\"itemCount\":\"1\",\"itemKey\":\"exhaust_fan\",\"itemText\":\"抽風機\"},{\"itemCount\":\"1\",\"itemKey\":\"hand_shower\",\"itemText\":\"蓮蓬頭沐浴組\"},{\"itemCount\":\"1\",\"itemKey\":\"storage_water_heater\",\"itemText\":\"儲熱式熱水器\"}]",
+    "custom-list": "[]"
+   },
+   {
+    "space-title": "\"陽台\"",
+    "space-count": "1",
+    "furniture-list": "[]",
+    "appliance-list": "[{\"itemCount\":\"1\",\"itemKey\":\"washing_machine\",\"itemText\":\"洗衣機\"}]",
+    "custom-list": "[]"
+   },
+   {
+    "space-title": "'大樓與群組'"
+   }
+  ],
+  "contact": {
+   "name": "（已移除）",
+   "company": "富喬租管⁺ 住宅+店面+車位",
+   "phone": "（已移除）",
+   "line": "（已移除）"
+  }
+ }
+}

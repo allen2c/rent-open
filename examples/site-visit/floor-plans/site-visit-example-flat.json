@@ -1,0 +1,75 @@
+{
+  "listingId": "site-visit-example-flat",
+  "source": "Made up for the example: a 7 m x 9 m flat with a front balcony, living room, kitchen, bathroom, bedroom and study.",
+  "units": "meters; x to the right of the plan, y up the plan (the rear of the flat); the balcony faces the street at the bottom",
+  "ceilingHeight": 2.7,
+  "edgeLabels": { "bottom": "Front (street)", "top": "Rear" },
+  "start": { "at": [2.4, 2.4], "yaw": 0 },
+  "spaces": [
+    { "id": "front-balcony", "name": "Balcony", "kind": "balcony", "polygon": [[0, 0], [7, 0], [7, 1.2], [0, 1.2]], "label": [3.5, 0.6] },
+    { "id": "living-room", "name": "Living room", "kind": "living", "polygon": [[0, 1.2], [4.5, 1.2], [4.5, 5.5], [0, 5.5]], "label": [2.2, 3.4] },
+    { "id": "kitchen", "name": "Kitchen", "kind": "kitchen", "polygon": [[4.5, 1.2], [7, 1.2], [7, 3.5], [4.5, 3.5]], "label": [5.75, 2.3] },
+    { "id": "bathroom", "name": "Bathroom", "kind": "bathroom", "polygon": [[4.5, 3.5], [7, 3.5], [7, 5.5], [4.5, 5.5]], "label": [5.75, 4.5], "ceilingHeight": 2.4 },
+    { "id": "bedroom", "name": "Bedroom", "kind": "bedroom", "polygon": [[0, 5.5], [4.2, 5.5], [4.2, 9], [0, 9]], "label": [2.1, 7.6] },
+    { "id": "study", "name": "Study", "kind": "bedroom", "polygon": [[4.2, 5.5], [7, 5.5], [7, 9], [4.2, 9]], "label": [5.6, 7.6] }
+  ],
+  "walls": [
+    { "id": "balcony-railing", "axis": "x", "at": 0, "span": [0, 7], "thickness": 0.15, "openings": [{ "kind": "grille", "span": [0.2, 6.8], "sill": 1.0, "head": 2.5 }] },
+    { "id": "balcony-west-wall", "axis": "y", "at": 0, "span": [0, 1.2], "thickness": 0.2 },
+    { "id": "balcony-east-wall", "axis": "y", "at": 7, "span": [0, 1.2], "thickness": 0.2 },
+    {
+      "id": "front-wall", "axis": "x", "at": 1.2, "span": [0, 7], "thickness": 0.2,
+      "openings": [
+        { "kind": "sliding-door", "span": [0.8, 3.6], "head": 2.3, "openSpan": [2.2, 3.6] },
+        { "kind": "window", "span": [5.0, 6.4], "sill": 1.0, "head": 2.1 }
+      ]
+    },
+    {
+      "id": "west-wall", "axis": "y", "at": 0, "span": [1.2, 9], "thickness": 0.2,
+      "openings": [
+        { "kind": "door", "span": [3.0, 3.95], "head": 2.1, "state": "closed", "name": "Front door", "color": "#6b4a2e" },
+        { "kind": "window", "span": [6.6, 8.0], "sill": 0.9, "head": 2.1 }
+      ]
+    },
+    {
+      "id": "east-wall", "axis": "y", "at": 7, "span": [1.2, 9], "thickness": 0.2,
+      "openings": [
+        { "kind": "window", "span": [4.2, 4.9], "sill": 1.5, "head": 2.1 },
+        { "kind": "window", "span": [6.6, 8.0], "sill": 0.9, "head": 2.1 }
+      ]
+    },
+    { "id": "rear-wall", "axis": "x", "at": 9, "span": [0, 7], "thickness": 0.2, "openings": [{ "kind": "window", "span": [1.0, 3.0], "sill": 0.9, "head": 2.1 }] },
+    { "id": "kitchen-bathroom-wall", "axis": "x", "at": 3.5, "span": [4.5, 7], "thickness": 0.12 },
+    {
+      "id": "living-room-east-wall", "axis": "y", "at": 4.5, "span": [1.2, 5.5], "thickness": 0.12,
+      "openings": [
+        { "kind": "door", "span": [2.2, 3.0], "head": 2.1, "state": "open", "leaf": { "hinge": 0, "into": 1, "open": 90 } },
+        { "kind": "door", "span": [4.5, 5.25], "head": 2.1, "state": "open", "leaf": { "hinge": 1, "into": 1, "open": 90 } }
+      ]
+    },
+    {
+      "id": "bedroom-wall", "axis": "x", "at": 5.5, "span": [0, 7], "thickness": 0.12,
+      "openings": [
+        { "kind": "door", "span": [2.6, 3.4], "head": 2.1, "state": "open", "leaf": { "hinge": 1, "into": 1, "open": 90 } },
+        { "kind": "door", "span": [5.0, 5.8], "head": 2.1, "state": "open", "leaf": { "hinge": 0, "into": 1, "open": 90 } }
+      ]
+    },
+    { "id": "bedroom-study-wall", "axis": "y", "at": 4.2, "span": [5.5, 9], "thickness": 0.12 }
+  ],
+  "beams": [{ "axis": "x", "at": 5.5, "span": [0, 4.5], "drop": 0.4, "width": 0.25 }],
+  "furniture": [
+    { "name": "Sofa", "label": [0.75, 3.4], "boxes": [
+      { "box": [0.25, 2.2, 1.1, 4.4], "z": [0, 0.42], "color": "#9aa5b1", "material": "fabric" },
+      { "box": [0.15, 2.2, 0.35, 4.4], "z": [0.42, 0.85], "color": "#8a96a3", "material": "fabric" }
+    ] },
+    { "name": "Coffee table", "boxes": [{ "box": [1.6, 2.8, 2.4, 3.8], "z": [0, 0.4], "color": "#a07850", "material": "wood" }] },
+    { "name": "Kitchen counter", "label": [6.6, 2.3], "boxes": [{ "box": [6.35, 1.4, 6.9, 3.35], "z": [0, 0.88], "color": "#d9d4cc" }] },
+    { "name": "Bed", "label": [1.4, 7.6], "boxes": [
+      { "box": [0.3, 6.6, 2.4, 8.7], "z": [0, 0.5], "color": "#e8e2d6", "material": "fabric" },
+      { "box": [0.3, 8.6, 2.4, 8.8], "z": [0, 0.95], "color": "#8b6a4a", "material": "wood" }
+    ] },
+    { "name": "Wardrobe", "label": [3.6, 7.6], "boxes": [{ "box": [3.5, 6.2, 4.1, 8.4], "z": [0, 2.2], "color": "#c8b79e", "material": "wood" }] },
+    { "name": "Desk", "label": [5.6, 8.4], "boxes": [{ "box": [4.6, 8.2, 6.6, 8.85], "z": [0, 0.75], "color": "#b08d64", "material": "wood" }] }
+  ],
+  "photos": []
+}

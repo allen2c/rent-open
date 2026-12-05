@@ -1,0 +1,37 @@
+{
+  "name": "rent-open",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview",
+    "test": "npm run test-server && npm run test-collector",
+    "test-server": "node --test server/server.test.mjs",
+    "test-collector": "cd collector && uv run pytest -q",
+    "collect-daily": "cd collector && uv run python -m rent_open_collector.daily",
+    "rebuild-listings": "cd collector && uv run python -m rent_open_collector.collect all-sources build",
+    "site-visits": "cd collector && uv run python -m rent_open_collector.site_visit",
+    "geocode-places": "node scripts/geocode-places.ts",
+    "build-commute-grid": "node scripts/build-commute-grid.ts",
+    "compute-commute-grid-r5": "cd routing && uv run python compute_commute_grid.py",
+    "build-map-overlays": "cd routing && uv run python build_map_overlays.py",
+    "deploy": "scripts/deploy.sh"
+  },
+  "dependencies": {
+    "d3-contour": "^4.0.3",
+    "leaflet": "^1.9.4",
+    "three": "^0.187.0"
+  },
+  "devDependencies": {
+    "@types/d3-contour": "^3.0.6",
+    "@types/leaflet": "^1.9.22",
+    "@types/node": "^26.6.6",
+    "@types/three": "^0.187.0",
+    "typescript": "^7.0.2",
+    "vite": "^8.3.6"
+  },
+  "engines": {
+    "node": ">=22.18"
+  }
+}

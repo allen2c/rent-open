@@ -1,0 +1,143 @@
+{
+  "locale": "en",
+  "region": {
+    "city": "臺北市",
+    "districts": [
+      "中正區",
+      "大安區",
+      "信義區",
+      "松山區",
+      "中山區"
+    ],
+    "timezone": "Asia/Taipei"
+  },
+  "map": {
+    "center": {
+      "lat": 25.04,
+      "lng": 121.54
+    },
+    "zoom": 13,
+    "commuteGrid": {
+      "bounds": {
+        "south": 24.99,
+        "north": 25.09,
+        "west": 121.48,
+        "east": 121.6
+      },
+      "stepMeters": 1000
+    },
+    "overlays": {
+      "busRoutePrefixes": [
+        "TPE",
+        "NWT"
+      ],
+      "landmarks": [
+        {
+          "label": "Taipei 101",
+          "osmNames": [
+            "台北101",
+            "臺北101"
+          ]
+        },
+        {
+          "label": "Taipei Main Station",
+          "osmNames": [
+            "臺北車站",
+            "台北車站"
+          ]
+        },
+        {
+          "label": "Daan Forest Park",
+          "osmNames": [
+            "大安森林公園"
+          ]
+        },
+        {
+          "label": "National Taiwan University",
+          "osmNames": [
+            "國立臺灣大學"
+          ]
+        },
+        {
+          "label": "Chiang Kai-shek Memorial Hall",
+          "osmNames": [
+            "中正紀念堂"
+          ]
+        },
+        {
+          "label": "Songshan Airport",
+          "osmNames": [
+            "臺北松山機場",
+            "松山機場"
+          ]
+        }
+      ]
+    }
+  },
+  "people": [
+    {
+      "id": "alex",
+      "name": "Alex",
+      "destination": {
+        "label": "Alex's office (Taipei 101)",
+        "address": "No. 7, Section 5, Xinyi Road, Xinyi District, Taipei City",
+        "location": {
+          "lat": 25.033964,
+          "lng": 121.564472
+        }
+      }
+    },
+    {
+      "id": "sam",
+      "name": "Sam",
+      "destination": {
+        "label": "Sam's office (Taipei Main Station)",
+        "address": "No. 3, Beiping West Road, Zhongzheng District, Taipei City",
+        "location": {
+          "lat": 25.047924,
+          "lng": 121.517081
+        }
+      }
+    }
+  ],
+  "places": [],
+  "commute": {
+    "arrival": {
+      "weekday": "Wednesday",
+      "time": "09:00"
+    }
+  },
+  "criteria": {
+    "maxCommuteMinutesEachPerson": 45,
+    "acceptedUnitKinds": [
+      "whole-unit",
+      "independent-suite"
+    ],
+    "requireElevator": true,
+    "requireBalcony": false,
+    "requireKitchen": true,
+    "requireSeparateBedroom": true,
+    "rejectWindowAirConditioner": true,
+    "maxMonthlyTotalTwd": 40000,
+    "minAreaPing": 12,
+    "minAreaPingDuplex": 10,
+    "excludeBuildingTypes": [
+      "rooftop-addition",
+      "basement",
+      "sheet-metal-illegal-structure",
+      "illegal-partition",
+      "storefront"
+    ],
+    "occupants": {
+      "count": 2,
+      "genders": [
+        "female",
+        "male"
+      ]
+    }
+  },
+  "watchAreas": [],
+  "sources": {
+    "enabled": "all"
+  }
+}

@@ -1,0 +1,15 @@
+# your own search: settings, keys and everything collected
+config.json
+.env
+.env.*
+!.env.example
+data/
+instances/
+
+.DS_Store
+__pycache__/
+.venv/
+.pytest_cache/
+node_modules/
+dist/
+tmp/

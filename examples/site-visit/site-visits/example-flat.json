@@ -1,0 +1,23 @@
+{
+  "id": "example-flat",
+  "title": "Example flat (made up, for trying the floor plan and 3D tour)",
+  "address": "臺北市大安區新生南路二段",
+  "district": "大安區",
+  "addedAt": "2026-12-01T10:00:00+0800",
+  "description": "A made-up one-bedroom flat with a study, to show how a site visit and its floor plan look. Rent, area, floor and elevator are left out on purpose, so they show up as unknown.",
+  "facts": {
+    "unitKind": "whole-unit",
+    "rooms": 2,
+    "livingRooms": 1,
+    "bathrooms": 1,
+    "balconies": 1,
+    "hasBalcony": true,
+    "hasKitchen": true,
+    "cookingAllowed": true,
+    "bedPlacement": "separate-room",
+    "hasWindowAc": false,
+    "isBasement": false,
+    "isDuplex": false
+  },
+  "photos": []
+}

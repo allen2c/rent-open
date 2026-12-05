@@ -1,0 +1,272 @@
+{
+ "fetchedAt": "2026-11-06T22:52:44+0800",
+ "fetchedAtEpoch": 1793976764.878365,
+ "listItem": {
+  "sn": "WR88928",
+  "objName": "松江路套房電梯24H管理可租補",
+  "emphasis1": "距行天宮捷運4號出口約850公尺　松江路門牌，近高速公路",
+  "mrt": "捷運-行天宮",
+  "feature": "sgmb",
+  "photo1": "https://img.hbhousing.com.tw/pictures/A797%2fA797WR88928a.jpg?1793976755",
+  "photo2": "https://img.hbhousing.com.tw/pictures/A797%2fA797WR88928e.jpg?1793976755",
+  "photoCount": 6,
+  "layoutPic": "https://img.hbhousing.com.tw/pictures/A797%2fA797WR88928b.jpg?1793976755",
+  "originalPrice": null,
+  "price": 2.8,
+  "salePrice": null,
+  "rentPrice": 2.8,
+  "room": 1,
+  "hall": 0,
+  "bath": 1,
+  "special": "1房(室)--廳1衛",
+  "area": 11.04,
+  "type": "獨立套房",
+  "doorplate": "中山區松江路",
+  "style": "華廈",
+  "parking": "無",
+  "floor": "2",
+  "floorTotal": "6",
+  "age": 30.3,
+  "nearbyMRT": null,
+  "storeID": "A797",
+  "modifiedDate": null,
+  "rooftopAddition": "",
+  "rn": null,
+  "fireAlarm": 1,
+  "myFav": null,
+  "mrtDis": 987,
+  "lon": 121.532734988,
+  "lat": 25.0679515391,
+  "landArea": null,
+  "mainArea": 6.58,
+  "affiliatedArea": 0.5,
+  "rentSell": 1,
+  "cityNo": 3,
+  "zipCode": "104",
+  "category": "租屋,台北市,中山區,松江路,獨立套房,華廈"
+ },
+ "detail": {
+  "displayMode": 1,
+  "sn": "WR88928",
+  "contractNo": "T139073",
+  "objName": "松江路套房電梯24H管理可租補",
+  "feature": "sgmb",
+  "doorplate": "中山區松江路",
+  "price": 0,
+  "style": "華廈",
+  "area": 11.04,
+  "landArea": 0,
+  "completionDate": "1996-07-19",
+  "age": 30.3,
+  "floorTotal": "6",
+  "floor": "2",
+  "type": "住家用",
+  "rentSell": 1,
+  "photos": [
+   {
+    "space": null,
+    "photoUrl": "https://img.hbhousing.com.tw/pictures/A797%2fA797WR88928a.jpg?1793976764",
+    "clearedPhotoUrl": null
+   },
+   {
+    "space": null,
+    "photoUrl": "https://img.hbhousing.com.tw/pictures/A797%2fA797WR88928e.jpg?1793976764",
+    "clearedPhotoUrl": null
+   },
+   {
+    "space": null,
+    "photoUrl": "https://img.hbhousing.com.tw/pictures/A797%2fA797WR88928f.jpg?1793976764",
+    "clearedPhotoUrl": null
+   },
+   {
+    "space": null,
+    "photoUrl": "https://img.hbhousing.com.tw/pictures/A797%2fA797WR88928g.jpg?1793976764",
+    "clearedPhotoUrl": null
+   },
+   {
+    "space": null,
+    "photoUrl": "https://img.hbhousing.com.tw/pictures/A797%2fA797WR88928d.jpg?1793976764",
+    "clearedPhotoUrl": null
+   },
+   {
+    "space": null,
+    "photoUrl": "https://img.hbhousing.com.tw/pictures/A797%2fA797WR88928h.jpg?1793976764",
+    "clearedPhotoUrl": null
+   }
+  ],
+  "photo1": "https://img.hbhousing.com.tw/pictures/A797%2fA797WR88928a.jpg?1793976764",
+  "photo2": "https://img.hbhousing.com.tw/pictures/A797%2fA797WR88928e.jpg?1793976764",
+  "photo3": "https://img.hbhousing.com.tw/pictures/A797%2fA797WR88928f.jpg?1793976764",
+  "photo4": "https://img.hbhousing.com.tw/pictures/A797%2fA797WR88928g.jpg?1793976764",
+  "photo5": "https://img.hbhousing.com.tw/pictures/A797%2fA797WR88928d.jpg?1793976764",
+  "photo6": "https://img.hbhousing.com.tw/pictures/A797%2fA797WR88928h.jpg?1793976764",
+  "photo7": null,
+  "photo8": null,
+  "photo9": null,
+  "photo10": null,
+  "photo11": null,
+  "photo12": null,
+  "photo13": null,
+  "photo14": null,
+  "photo15": null,
+  "photo16": null,
+  "photo17": null,
+  "photo18": null,
+  "photo19": null,
+  "photo20": null,
+  "layoutPic": "https://img.hbhousing.com.tw/pictures/A797%2fA797WR88928b.jpg?1793976764",
+  "video": null,
+  "cityNo": 3,
+  "zipCode": "104",
+  "rent": 2.8,
+  "room": 1,
+  "hall": 0,
+  "bath": 1,
+  "location1": "東南",
+  "location2": "西北",
+  "parkingMethod": null,
+  "parking": "無",
+  "school": "市立中山國小,市立北安國中,市立新興國中",
+  "manageFee": "700",
+  "park": "花博公園新生園區,德惠公園",
+  "emphasis1": "距行天宮捷運4號出口約850公尺",
+  "emphasis2": "松江路門牌，近高速公路",
+  "emphasis3": "家具全，有陽台",
+  "emphasis4": "24小時管理，垃圾集中區",
+  "emphasis5": "即可入住，租金含稅可報租補",
+  "ctr": 149,
+  "lifeCircle": null,
+  "mrt": "O09行天宮",
+  "email": "（已移除）",
+  "rentDeposit": 5.6,
+  "exteriorWall": null,
+  "special": "1房(室)--廳1衛",
+  "facingRoadWidth": 40,
+  "lon": 121.532734988,
+  "lat": 25.0679515391,
+  "presale": 0,
+  "market": "全聯",
+  "busStation": "新喜里/新生公園",
+  "originalPrice": null,
+  "mainArea": 6.58,
+  "affiliatedArea": 0.5,
+  "parkingArea": 0,
+  "publicFacilityArea": 3.96,
+  "basementArea": 0,
+  "facilityParkingArea": 0,
+  "affiliatedBasementArea": 0,
+  "rooftopAddition": "",
+  "isRooftopAddition": 0,
+  "picsStreamShow": 1,
+  "landWidth": 0,
+  "landDepth": 0,
+  "vr": 0,
+  "managementFeeUnit2": "每月",
+  "city": "台北市",
+  "district": "中山區",
+  "road": "松江路",
+  "cityArea": "台北市中山區",
+  "uprice": 0.25,
+  "photoCount": 6,
+  "lowPublicFacility_YN": 0,
+  "newHouse_YN": 0,
+  "manageMethod": "24小時",
+  "elevator_YN": 1,
+  "communityNo": "0008687",
+  "parking_YN": 0,
+  "useDistrict": null,
+  "community": "松江金棧",
+  "featureDesc": null,
+  "parkingManageFee": null,
+  "belowMarket": 0,
+  "priceDown": 0,
+  "priceDownRatio": null,
+  "vrUrl": null,
+  "car_Charger": null,
+  "pet": 1,
+  "fireAlarm": 1,
+  "furniture": "衣櫃,雙人床,書桌,椅子",
+  "equipment": "洗衣機,液晶電視,冰箱,冷氣,電磁爐",
+  "identity": null,
+  "shortRent": 0,
+  "cook": 1,
+  "gender": null,
+  "landlord": 0,
+  "myFav": null,
+  "brandLogo": "https://s.hbhousing.com.tw/icon/hbr-bg.png",
+  "registration": 1,
+  "partition": "無隔間",
+  "landType": "住宅用地",
+  "brokerCard": {
+   "brokerID": null,
+   "name": "（已移除）",
+   "tel": "0900-000-000",
+   "ext": null,
+   "mobile": null,
+   "picUrl": "（已移除）",
+   "lineInviteUrl": null,
+   "lineQRCode": null,
+   "storeID": "A797",
+   "storeName": "忠孝SOGO加盟店",
+   "company": "佑兆資產管理有限公司"
+  },
+  "nearby": {
+   "mrt": [
+    {
+     "name": "行天宮",
+     "dis": 988
+    }
+   ],
+   "park": [
+    {
+     "name": "德惠公園",
+     "dis": 115
+    },
+    {
+     "name": "花博公園新生園區",
+     "dis": 348
+    }
+   ],
+   "school": [
+    {
+     "name": "市立中山國小",
+     "dis": 801
+    },
+    {
+     "name": "市立新興國中",
+     "dis": 914
+    },
+    {
+     "name": "市立北安國中",
+     "dis": 1461
+    }
+   ],
+   "market": [
+    {
+     "name": "全聯",
+     "dis": null
+    }
+   ],
+   "busStation": [
+    {
+     "name": "新喜里/新生公園",
+     "dis": null
+    }
+   ]
+  },
+  "analysis": {
+   "totalAveragePrice": 82.42,
+   "yearCompareRatio": 2,
+   "lastStatsYearMonth": "115年09月",
+   "remarks": "6個月內平均成交行情"
+  },
+  "affiliatedDetails": [
+   {
+    "name": "陽台",
+    "area": 0.5
+   }
+  ],
+  "objType": "獨立套房",
+  "category": "租屋,台北市,中山區,松江路,獨立套房,華廈"
+ }
+}

@@ -1,0 +1,53 @@
+# Production on the VM, copied to /opt/rent-open/compose.yml by scripts/deploy.sh.
+# /opt/rent-open/.env (written by the deploy script, mode 600) holds only PUBLIC_ORIGIN,
+# AUTH_USERNAME, AUTH_PASSWORD and CLOUDFLARE_TUNNEL_TOKEN; each container gets only what it needs.
+# The tunnel's public hostname (Cloudflare dashboard) points at http://web:8080.
+name: rent-open
+
+x-hardening: &hardening
+  restart: unless-stopped
+  read_only: true
+  cap_drop: [ALL]
+  security_opt: ["no-new-privileges:true"]
+  logging:
+    driver: json-file
+    options: { max-size: "10m", max-file: "3" }
+
+services:
+  web:
+    <<: *hardening
+    build: ./server
+    image: rent-open-web:local
+    container_name: rent-open-web
+    user: "1000:1000"
+    environment:
+      AUTH_USERNAME: ${AUTH_USERNAME:?AUTH_USERNAME missing in .env}
+      AUTH_PASSWORD: ${AUTH_PASSWORD:?AUTH_PASSWORD missing in .env}
+      PUBLIC_ORIGIN: ${PUBLIC_ORIGIN:?PUBLIC_ORIGIN missing in .env}
+    volumes:
+      - ./site:/srv/site:ro
+      - ./photos:/srv/photos:ro
+      - ./data:/srv/data # bookmarks.json and sessions.json, owned by uid 1000
+    ports:
+      - "127.0.0.1:18027:8080" # VM-local checks only; the public way in is the tunnel
+    healthcheck:
+      test: ["CMD", "wget", "-q", "-O", "/dev/null", "http://127.0.0.1:8080/login"]
+      interval: 30s
+      timeout: 5s
+      retries: 3
+    mem_limit: 128m
+    pids_limit: 64
+
+  cloudflared:
+    <<: *hardening
+    image: cloudflare/cloudflared:2026.10.0
+    container_name: rent-open-tunnel
+    # Token via environment, not --token, so it does not show up in `ps` on the host.
+    command: tunnel --no-autoupdate run
+    environment:
+      TUNNEL_TOKEN: ${CLOUDFLARE_TUNNEL_TOKEN:?CLOUDFLARE_TUNNEL_TOKEN missing in .env}
+    depends_on:
+      web:
+        condition: service_healthy
+    mem_limit: 128m
+    pids_limit: 64

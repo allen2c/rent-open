@@ -1,0 +1,105 @@
+{
+ "fetchedAt": "2026-11-06T23:21:54+0800",
+ "fetchedAtEpoch": 1793978514.115573,
+ "listItem": {
+  "id": 26900,
+  "name": "內湖49-508",
+  "locale": "zh-TW",
+  "address": "台北市內湖區内湖路一段X號X樓之X",
+  "premises_use_for": "residential",
+  "room_number": 1,
+  "bathroom_number": 1,
+  "spec": "1房1廳1衛",
+  "size": "9.14 坪 (30 平方公尺)",
+  "size_data": {
+   "size": {
+    "m2": 30.22,
+    "sqm": 9.14,
+    "sq_ft": 325.29
+   },
+   "sell_size": {
+    "m2": null,
+    "sqm": null,
+    "sq_ft": null
+   },
+   "sell_land_size": {
+    "m2": null,
+    "sqm": null,
+    "sq_ft": null
+   }
+  },
+  "rent": "23,500",
+  "thumbnail": "https://img.jgbsmart.com/da/ac/daacfedf09e1ae10e26d3f5da496df15.jpeg",
+  "link": "https://www.jgbsmart.com/house/001DKG",
+  "isShowVr": true
+ },
+ "detail": {
+  "props": {
+   "address": "\"TW台北市內湖區内湖路一段X號X樓之X\"",
+   "community-name": "\"內湖49\"",
+   "rent": "{\n            dollarSign: \"TWD\",\n            amount: \"23,500\",\n        }",
+   "has-included-fees": "false",
+   "gallery": "[{\"img\":\"\",\"description\":\"\",\"liveTourLink\":\"https:\\/\\/livetour.istaging.com\\/5c8a170c-b6f9-4a07-af8b-c2c8445fff6d?index=1&share=hidden&hideContactInfo=true\"},{\"img\":\"https:\\/\\/img.jgbsmart.com\\/da\\/ac\\/daacfedf09e1ae10e26d3f5da496df15.jpeg\",\"description\":null},{\"img\":\"https:\\/\\/img.jgbsmart.com\\/96\\/35\\/9635ec567d0e111635d15af3ddb99726.jpeg\",\"description\":null},{\"img\":\"https:\\/\\/img.jgbsmart.com\\/c7\\/39\\/c73960fee8bf88f756b10ea618c2c508.jpeg\",\"description\":null},{\"img\":\"https:\\/\\/img.jgbsmart.com\\/4a\\/64\\/4a647422161e9775d40d5ed8c92bcb47.jpeg\",\"description\":null},{\"img\":\"https:\\/\\/img.jgbsmart.com\\/e3\\/5c\\/e35c5894fd099cd0671d6b556df4bd4b.jpeg\",\"description\":null},{\"img\":\"https:\\/\\/img.jgbsmart.com\\/14\\/65\\/14655ef8ab383074c2b14a23a01428ef.jpeg\",\"description\":null},{\"img\":\"https:\\/\\/img.jgbsmart.com\\/0a\\/26\\/0a268baeb4c6b736f0d6b6032c3df6f7.jpeg\",\"description\":null}]",
+   "fees-list": "{\"電費\":{\"unit\":\"meter\",\"amount\":null,\"summer_amount\":null,\"self\":false,\"rent_include\":false,\"topup_meter\":false,\"is_taxable\":false,\"average_price\":\"0\"},\"水費\":{\"unit\":\"meter\",\"amount\":null,\"self\":false,\"rent_include\":false,\"is_taxable\":false,\"average_price\":\"0\",\"topup_meter\":false},\"瓦斯費\":{\"unit\":\"meter\",\"amount\":null,\"self\":false,\"rent_include\":false,\"is_taxable\":false,\"average_price\":\"0\"},\"網路費\":{\"unit\":\"month\",\"amount\":null,\"self\":false,\"rent_include\":false,\"is_taxable\":false,\"average_price\":\"0\"},\"第四台\":{\"unit\":\"month\",\"amount\":null,\"self\":false,\"rent_include\":false,\"is_taxable\":false,\"average_price\":\"0\"},\"管理費\":{\"unit\":\"month\",\"amount\":\"800\",\"self\":false,\"rent_include\":false,\"is_taxable\":false,\"average_price\":\"0\"},\"車位管理費\":{\"unit\":\"month\",\"amount\":null,\"self\":false,\"rent_include\":false,\"is_taxable\":false,\"average_price\":\"0\"},\"清潔費\":{\"unit\":\"month\",\"amount\":\"650\",\"self\":false,\"rent_include\":false,\"is_taxable\":false,\"average_price\":\"0\",\"topup_meter\":false},\"雜費\":{\"id\":\"W1X3=NgPQxcuGu=UGsr8\",\"unit\":\"month\",\"amount\":\"1000\",\"self\":false,\"rent_include\":false}}",
+   "premises-use-for": "\"residential\"",
+   "floors": "{\n            current: \"5\",\n            total: \"5\",\n        }",
+   "building-type": "\"華廈\"",
+   "pattern": "\"1房 1廳 1衛\"",
+   "space-type": "\"\"",
+   "layout": "{\n            rooms: 1,\n            bathrooms: 1,\n            seats: 0,\n        }",
+   "size": "\"約 9.14 坪 (30.22 平方公尺)\"",
+   "deposit": "2",
+   "check-in": "{\n            check_in_after_contract: false,\n            check_in_date: \"隨時\",\n            check_in_other: \"\",\n        }",
+   "min-lease-period": "{\n            minLease: 12,\n            minLeaseUnit: \"month\",\n            minLeaseLabel: {\"1\":\"1 個月\",\"3\":\"3 個月\",\"6\":\"6 個月\",\"12\":\"1 年\",\"24\":\"2 年\"},\n        }",
+   "parking-space": "{\n            car: false,\n            scooter: false\n        }",
+   "premises-age": "null",
+   "restrictions": "{\n            identityLimit: {\"student\":false,\"office_worker\":false,\"family\":false,\"male\":false,\"female\":false},\n            cookingLimit: \"y\",\n            petLimit: \"y\",\n            mrt: [{\"line\":\"文湖線\",\"stations\":[\"劍南路\"]}],\n            trafficAdditional: \"🚝走路約5分至鐘至劍南捷運站\\r\\n🚶走路約5分鐘至美麗華\\r\\n🏪至家樂福超市只要5分鐘\",\n            sourceAdditional: \"⭐⭐歡迎約看成交免服務費⭐⭐\\r\\n💗捷運劍南路💗近美麗華💗有對外窗\\r\\n\\r\\n🏠地址：內湖區內湖路一段X號\\r\\n🏠房號：508\\r\\n🏠樓層：5F\\/5F (有電梯)\\r\\n🏠格局：1房1廳1衛1陽\\r\\n💰租金：依標題\\r\\n💰押金：兩個月\\r\\n💰雜費：含系統服務費、水費、電費\\r\\n預收1000元\\/月，退租或續約時多退少補\\r\\n💰管理費：800元\\/月\\r\\n💰垃圾代收費：650元\\/月\\r\\n💰冷氣清洗費 : 1800元\\/台\\/年(後收)\\r\\n\\r\\n🚫禁菸 \\r\\n⭕️可寵\\r\\n⭕️可報稅、入戶籍 \\r\\n\\r\\n❄️家具家電全\\r\\n❄️有獨立洗衣機\\r\\n❄️有專屬曬衣空間\\r\\n❄️採光良好，有對外窗\\r\\n❄️有代收垃圾\\r\\n❄️生活機能便利，附近有超商超市\\r\\n\\r\\n公共設施：\\r\\n❄️2樓管理室有微波爐\\r\\n❄️4樓茶水間有飲水機\\r\\n❄️頂樓有投幣式烘衣機\",\n            conventionAdditional: \"🚫禁菸 ⭕️可寵（只可貓）\\r\\n可報稅、入戶籍\\r\\n💰冷氣清洗費 : 1800元\\/台\\/年(後收)\",\n        }",
+   "estate-direction": "{\n            labelsDirection: {\"a\":\"坐東朝西\",\"b\":\"坐南朝北\",\"c\":\"坐西朝東\",\"d\":\"坐北朝南\",\"e\":\"坐東南朝西北\",\"f\":\"坐東北朝西南\",\"g\":\"坐西南朝東北\",\"h\":\"坐西北朝東南\"},\n            direction: null,\n        }",
+   "is-registration": "\"y\"",
+   "ad-use-for": "\"\"",
+   "fees-amount-list": "{\"電費\":{\"amount\":\"\",\"summer_amount\":\"\"},\"水費\":{\"amount\":\"\",\"summer_amount\":\"\"},\"瓦斯費\":{\"amount\":\"\",\"summer_amount\":\"\"},\"網路費\":{\"amount\":\"\",\"summer_amount\":\"\"},\"第四台\":{\"amount\":\"\",\"summer_amount\":\"\"},\"管理費\":{\"amount\":\"TWD 800.00\",\"summer_amount\":\"\"},\"車位管理費\":{\"amount\":\"\",\"summer_amount\":\"\"},\"清潔費\":{\"amount\":\"TWD 650.00\",\"summer_amount\":\"\"},\"雜費\":{\"amount\":\"TWD 1,000.00\",\"summer_amount\":\"\"}}",
+   "common-community-list": "[{\"itemCount\":true,\"itemKey\":\"lift\",\"itemText\":\"電梯\"}]",
+   "custom-community-list": "[]",
+   "common-safety-list": "[{\"itemCount\":true,\"itemKey\":\"fire_extinguisher\",\"itemText\":\"滅火器\"}]"
+  },
+  "spaces": [
+   {
+    "space-title": "\"房間\"",
+    "space-count": "1",
+    "furniture-list": "[{\"itemCount\":\"1\",\"itemKey\":\"double_bed\",\"itemText\":\"雙人床\"},{\"itemCount\":\"1\",\"itemKey\":\"closet\",\"itemText\":\"衣櫃\"},{\"itemCount\":\"2\",\"itemKey\":\"cabinet\",\"itemText\":\"櫃子\"},{\"itemCount\":\"1\",\"itemKey\":\"curtain\",\"itemText\":\"窗簾組\"}]",
+    "appliance-list": "[{\"itemCount\":\"1\",\"itemKey\":\"air_conditioner\",\"itemText\":\"冷氣\"},{\"itemCount\":\"1\",\"itemKey\":\"refrigerator\",\"itemText\":\"冰箱\"},{\"itemCount\":\"1\",\"itemKey\":\"remote_control\",\"itemText\":\"遙控器\"}]",
+    "custom-list": "[{\"itemCount\":\"1\",\"itemKey\":\"custom\",\"itemText\":\"床箱\"}]"
+   },
+   {
+    "space-title": "\"客廳\\/餐廳\"",
+    "space-count": "1",
+    "furniture-list": "[{\"itemCount\":\"1\",\"itemKey\":\"sofa\",\"itemText\":\"沙發\"}]",
+    "appliance-list": "[{\"itemCount\":\"1\",\"itemKey\":\"TV\",\"itemText\":\"電視\"},{\"itemCount\":\"1\",\"itemKey\":\"remote_control\",\"itemText\":\"遙控器\"}]",
+    "custom-list": "[{\"itemCount\":\"1\",\"itemKey\":\"custom\",\"itemText\":\"電視櫃\"},{\"itemCount\":\"1\",\"itemKey\":\"custom\",\"itemText\":\"茶几\"},{\"itemCount\":\"1\",\"itemKey\":\"custom\",\"itemText\":\"流理台\"}]"
+   },
+   {
+    "space-title": "\"衛浴\"",
+    "space-count": "1",
+    "furniture-list": "[]",
+    "appliance-list": "[]",
+    "custom-list": "[{\"itemCount\":\"1\",\"itemKey\":\"custom\",\"itemText\":\"儲熱式熱水器\"},{\"itemCount\":\"1\",\"itemKey\":\"custom\",\"itemText\":\"坐式馬桶\"},{\"itemCount\":\"1\",\"itemKey\":\"custom\",\"itemText\":\"洗手台\"},{\"itemCount\":\"1\",\"itemKey\":\"custom\",\"itemText\":\"蓮蓬頭沐浴組\"}]"
+   },
+   {
+    "space-title": "\"陽台\"",
+    "space-count": "1",
+    "furniture-list": "[{\"itemCount\":\"1\",\"itemKey\":\"kitchen_table\",\"itemText\":\"流理臺\"}]",
+    "appliance-list": "[{\"itemCount\":\"1\",\"itemKey\":\"washing_machine\",\"itemText\":\"洗衣機\"}]",
+    "custom-list": "[]"
+   },
+   {
+    "space-title": "'大樓與群組'"
+   }
+  ],
+  "contact": {
+   "name": "（已移除）",
+   "company": "豐馥包租",
+   "phone": "（已移除）",
+   "line": "（已移除）"
+  }
+ }
+}

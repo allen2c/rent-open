@@ -1,0 +1,284 @@
+{
+ "fetchedAt": "2026-11-06T22:52:36+0800",
+ "fetchedAtEpoch": 1793976756.912332,
+ "listItem": {
+  "sn": "WR82706",
+  "objName": "捷運忠孝新生站全新二房",
+  "emphasis1": "步行即可到達三創園區、華山園區　高樓層、社區邊間戶、可看101",
+  "mrt": "捷運-忠孝新生",
+  "feature": "sgmb",
+  "photo1": "https://img.hbhousing.com.tw/pictures/A748%2fA748WR82706a.jpg?1793976755",
+  "photo2": "https://img.hbhousing.com.tw/pictures/A748%2fA748WR82706e.jpg?1793976755",
+  "photoCount": 11,
+  "layoutPic": "https://img.hbhousing.com.tw/pictures/A748%2fA748WR82706b.jpg?1793976755",
+  "originalPrice": null,
+  "price": 3.95,
+  "salePrice": null,
+  "rentPrice": 3.95,
+  "room": 2,
+  "hall": 1,
+  "bath": 1,
+  "special": "2房(室)1廳1衛",
+  "area": 16.1,
+  "type": "住宅",
+  "doorplate": "大安區市民大道三段",
+  "style": "大樓",
+  "parking": "可租",
+  "floor": "9",
+  "floorTotal": "13",
+  "age": 0.9,
+  "nearbyMRT": null,
+  "storeID": "A748",
+  "modifiedDate": null,
+  "rooftopAddition": "",
+  "rn": null,
+  "fireAlarm": null,
+  "myFav": null,
+  "mrtDis": 314,
+  "lon": 121.533533008,
+  "lat": 25.0451071487,
+  "landArea": null,
+  "mainArea": 8.47,
+  "affiliatedArea": 1.22,
+  "rentSell": 1,
+  "cityNo": 3,
+  "zipCode": "106",
+  "category": "租屋,台北市,大安區,市民大道三段,住宅,大樓"
+ },
+ "detail": {
+  "displayMode": 1,
+  "sn": "WR82706",
+  "contractNo": "T134346",
+  "objName": "捷運忠孝新生站全新二房",
+  "feature": "sgmb",
+  "doorplate": "大安區市民大道三段",
+  "price": 0,
+  "style": "大樓",
+  "area": 16.1,
+  "landArea": 0,
+  "completionDate": "2025-12-02",
+  "age": 0.9,
+  "floorTotal": "13",
+  "floor": "9",
+  "type": null,
+  "rentSell": 1,
+  "photos": [
+   {
+    "space": null,
+    "photoUrl": "https://img.hbhousing.com.tw/pictures/A748%2fA748WR82706a.jpg?1793976756",
+    "clearedPhotoUrl": null
+   },
+   {
+    "space": null,
+    "photoUrl": "https://img.hbhousing.com.tw/pictures/A748%2fA748WR82706e.jpg?1793976756",
+    "clearedPhotoUrl": null
+   },
+   {
+    "space": null,
+    "photoUrl": "https://img.hbhousing.com.tw/pictures/A748%2fA748WR82706f.jpg?1793976756",
+    "clearedPhotoUrl": null
+   },
+   {
+    "space": null,
+    "photoUrl": "https://img.hbhousing.com.tw/pictures/A748%2fA748WR82706g.jpg?1793976756",
+    "clearedPhotoUrl": null
+   },
+   {
+    "space": null,
+    "photoUrl": "https://img.hbhousing.com.tw/pictures/A748%2fA748WR82706d.jpg?1793976756",
+    "clearedPhotoUrl": null
+   },
+   {
+    "space": null,
+    "photoUrl": "https://img.hbhousing.com.tw/pictures/A748%2fA748WR82706h.jpg?1793976756",
+    "clearedPhotoUrl": null
+   },
+   {
+    "space": null,
+    "photoUrl": "https://img.hbhousing.com.tw/pictures/A748%2fA748WR82706j.jpg?1793976756",
+    "clearedPhotoUrl": null
+   },
+   {
+    "space": null,
+    "photoUrl": "https://img.hbhousing.com.tw/pictures/A748%2fA748WR82706k.jpg?1793976756",
+    "clearedPhotoUrl": null
+   },
+   {
+    "space": null,
+    "photoUrl": "https://img.hbhousing.com.tw/pictures/A748%2fA748WR82706l.jpg?1793976756",
+    "clearedPhotoUrl": null
+   },
+   {
+    "space": null,
+    "photoUrl": "https://img.hbhousing.com.tw/pictures/A748%2fA748WR82706m.jpg?1793976756",
+    "clearedPhotoUrl": null
+   },
+   {
+    "space": null,
+    "photoUrl": "https://img.hbhousing.com.tw/pictures/A748%2fA748WR82706n.jpg?1793976756",
+    "clearedPhotoUrl": null
+   }
+  ],
+  "photo1": "https://img.hbhousing.com.tw/pictures/A748%2fA748WR82706a.jpg?1793976756",
+  "photo2": "https://img.hbhousing.com.tw/pictures/A748%2fA748WR82706e.jpg?1793976756",
+  "photo3": "https://img.hbhousing.com.tw/pictures/A748%2fA748WR82706f.jpg?1793976756",
+  "photo4": "https://img.hbhousing.com.tw/pictures/A748%2fA748WR82706g.jpg?1793976756",
+  "photo5": "https://img.hbhousing.com.tw/pictures/A748%2fA748WR82706d.jpg?1793976756",
+  "photo6": "https://img.hbhousing.com.tw/pictures/A748%2fA748WR82706h.jpg?1793976756",
+  "photo7": "https://img.hbhousing.com.tw/pictures/A748%2fA748WR82706j.jpg?1793976756",
+  "photo8": "https://img.hbhousing.com.tw/pictures/A748%2fA748WR82706k.jpg?1793976756",
+  "photo9": "https://img.hbhousing.com.tw/pictures/A748%2fA748WR82706l.jpg?1793976756",
+  "photo10": "https://img.hbhousing.com.tw/pictures/A748%2fA748WR82706m.jpg?1793976756",
+  "photo11": "https://img.hbhousing.com.tw/pictures/A748%2fA748WR82706n.jpg?1793976756",
+  "photo12": null,
+  "photo13": null,
+  "photo14": null,
+  "photo15": null,
+  "photo16": null,
+  "photo17": null,
+  "photo18": null,
+  "photo19": null,
+  "photo20": null,
+  "layoutPic": "https://img.hbhousing.com.tw/pictures/A748%2fA748WR82706b.jpg?1793976756",
+  "video": null,
+  "cityNo": 3,
+  "zipCode": "106",
+  "rent": 3.95,
+  "room": 2,
+  "hall": 1,
+  "bath": 1,
+  "location1": "西",
+  "location2": "東",
+  "parkingMethod": "倉儲式",
+  "parking": "可租",
+  "school": "市立新生國小,市立懷生國中",
+  "manageFee": null,
+  "park": "寧馨公園,大安125號綠地",
+  "emphasis1": "步行即可到達三創園區、華山園區",
+  "emphasis2": "高樓層、社區邊間戶、可看101",
+  "emphasis3": "有管理、代收垃圾，管理費每坪150元",
+  "emphasis4": "近北科大、忠新生捷運站步行約4分鐘",
+  "emphasis5": "倉儲式車位可另租，租金3600元/月",
+  "ctr": 623,
+  "lifeCircle": "台北科技大學生活圈",
+  "mrt": "O07忠孝新生",
+  "email": "（已移除）",
+  "rentDeposit": 7.9,
+  "exteriorWall": "花崗岩",
+  "special": "2房(室)1廳1衛",
+  "facingRoadWidth": 0,
+  "lon": 121.533533008,
+  "lat": 25.0451071487,
+  "presale": 0,
+  "market": "家樂福",
+  "busStation": "光華商場",
+  "originalPrice": null,
+  "mainArea": 8.47,
+  "affiliatedArea": 1.22,
+  "parkingArea": 0,
+  "publicFacilityArea": 6.41,
+  "basementArea": 0,
+  "facilityParkingArea": 0,
+  "affiliatedBasementArea": 0,
+  "rooftopAddition": "",
+  "isRooftopAddition": 0,
+  "picsStreamShow": 1,
+  "landWidth": 0,
+  "landDepth": 0,
+  "vr": 0,
+  "managementFeeUnit2": "每月",
+  "city": "台北市",
+  "district": "大安區",
+  "road": "市民大道三段",
+  "cityArea": "台北市大安區",
+  "uprice": 0.25,
+  "photoCount": 11,
+  "lowPublicFacility_YN": 0,
+  "newHouse_YN": 1,
+  "manageMethod": "白天",
+  "elevator_YN": 1,
+  "communityNo": null,
+  "parking_YN": 0,
+  "useDistrict": null,
+  "community": null,
+  "featureDesc": null,
+  "parkingManageFee": "1000元",
+  "belowMarket": 0,
+  "priceDown": 0,
+  "priceDownRatio": null,
+  "vrUrl": null,
+  "car_Charger": null,
+  "pet": null,
+  "fireAlarm": null,
+  "furniture": null,
+  "equipment": null,
+  "identity": null,
+  "shortRent": 0,
+  "cook": null,
+  "gender": null,
+  "landlord": null,
+  "myFav": null,
+  "brandLogo": "https://s.hbhousing.com.tw/icon/hbr-bg.png",
+  "registration": 1,
+  "partition": "水泥",
+  "landType": null,
+  "brokerCard": {
+   "brokerID": "（已移除）",
+   "name": "（已移除）",
+   "tel": "0900-000-000",
+   "ext": null,
+   "mobile": null,
+   "picUrl": "（已移除）",
+   "lineInviteUrl": "（已移除）",
+   "lineQRCode": "（已移除）",
+   "storeID": "A748",
+   "storeName": "承德京站加盟店",
+   "company": "信羚不動產有限公司"
+  },
+  "nearby": {
+   "mrt": [
+    {
+     "name": "忠孝新生",
+     "dis": 314
+    }
+   ],
+   "park": [
+    {
+     "name": "寧馨公園",
+     "dis": 82
+    }
+   ],
+   "school": [
+    {
+     "name": "市立懷生國中",
+     "dis": 890
+    },
+    {
+     "name": "市立新生國小",
+     "dis": 1713
+    }
+   ],
+   "market": [
+    {
+     "name": "家樂福",
+     "dis": null
+    }
+   ],
+   "busStation": [
+    {
+     "name": "光華商場",
+     "dis": null
+    }
+   ]
+  },
+  "analysis": {
+   "totalAveragePrice": 114.09,
+   "yearCompareRatio": -2,
+   "lastStatsYearMonth": "115年09月",
+   "remarks": "6個月內平均成交行情"
+  },
+  "affiliatedDetails": [],
+  "objType": "住宅",
+  "category": "租屋,台北市,大安區,市民大道三段,住宅,大樓"
+ }
+}

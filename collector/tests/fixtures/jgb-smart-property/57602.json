@@ -1,0 +1,73 @@
+{
+ "fetchedAt": "2026-11-06T23:21:48+0800",
+ "fetchedAtEpoch": 1793978508.228082,
+ "listItem": {
+  "id": 57602,
+  "name": "北安路B2套房",
+  "locale": "zh-TW",
+  "address": "台北市中山區北安路458巷39號",
+  "premises_use_for": "residential",
+  "room_number": 1,
+  "bathroom_number": 1,
+  "spec": "套房",
+  "size": "8.00 坪 (26 平方公尺)",
+  "size_data": {
+   "size": {
+    "m2": 26.45,
+    "sqm": 8,
+    "sq_ft": 284.71
+   },
+   "sell_size": {
+    "m2": null,
+    "sqm": null,
+    "sq_ft": null
+   },
+   "sell_land_size": {
+    "m2": null,
+    "sqm": null,
+    "sq_ft": null
+   }
+  },
+  "rent": "10,000",
+  "thumbnail": "https://css.jgbsmart.com/assets/img/pic_premises_thumbnail_3.png",
+  "link": "https://www.jgbsmart.com/house/00375C",
+  "isShowVr": false
+ },
+ "detail": {
+  "props": {
+   "address": "\"TW台北市中山區北安路458巷39號\"",
+   "community-name": "\"北安路458巷\"",
+   "rent": "{\n            dollarSign: \"TWD\",\n            amount: \"10,000\",\n        }",
+   "has-included-fees": "false",
+   "gallery": "[]",
+   "fees-list": "{\"電費\":{\"unit\":\"meter\",\"amount\":\"6\",\"summer_amount\":null,\"self\":false,\"rent_include\":false,\"is_taxable\":false,\"average_price\":\"0\",\"topup_meter\":false},\"水費\":{\"unit\":null,\"amount\":null,\"self\":false,\"rent_include\":false,\"is_taxable\":false,\"average_price\":\"0\"},\"瓦斯費\":{\"unit\":null,\"amount\":null,\"self\":false,\"rent_include\":false,\"is_taxable\":false,\"average_price\":\"0\"},\"網路費\":{\"unit\":null,\"amount\":null,\"self\":false,\"rent_include\":false,\"is_taxable\":false,\"average_price\":\"0\"},\"第四台\":{\"unit\":null,\"amount\":null,\"self\":false,\"rent_include\":false,\"is_taxable\":false,\"average_price\":\"0\"},\"管理費\":{\"unit\":null,\"amount\":null,\"self\":false,\"rent_include\":false,\"is_taxable\":false,\"average_price\":\"0\"},\"車位管理費\":{\"unit\":null,\"amount\":null,\"self\":false,\"rent_include\":false,\"is_taxable\":false,\"average_price\":\"0\"},\"清潔費\":{\"unit\":null,\"amount\":null,\"self\":false,\"rent_include\":false,\"is_taxable\":false,\"average_price\":\"0\"}}",
+   "premises-use-for": "\"residential\"",
+   "floors": "{\n            current: \"-1\",\n            total: \"7\",\n        }",
+   "building-type": "\"大樓\"",
+   "pattern": "\"套房\"",
+   "space-type": "\"\"",
+   "layout": "{\n            rooms: 1,\n            bathrooms: 1,\n            seats: 0,\n        }",
+   "size": "\"約 8.00 坪 (26.45 平方公尺)\"",
+   "deposit": "2",
+   "check-in": "{\n            check_in_after_contract: true,\n            check_in_date: \"隨時\",\n            check_in_other: \"\",\n        }",
+   "min-lease-period": "{\n            minLease: 12,\n            minLeaseUnit: \"month\",\n            minLeaseLabel: {\"1\":\"1 個月\",\"3\":\"3 個月\",\"6\":\"6 個月\",\"12\":\"1 年\",\"24\":\"2 年\"},\n        }",
+   "parking-space": "{\n            car: false,\n            scooter: false\n        }",
+   "premises-age": "42",
+   "restrictions": "{\n            identityLimit: {\"student\":true,\"office_worker\":false,\"family\":false,\"male\":false,\"female\":true},\n            cookingLimit: \"n\",\n            petLimit: \"n\",\n            mrt: null,\n            trafficAdditional: null,\n            sourceAdditional: \"找某人租房子就對了！因為我會站在雙方的最佳利益去做協商～\\r\\n\\r\\n而且我就是「做服務、做口碑」起家的!\\r\\n\\r\\n我相信我可以為您服務到滿意！房東如果需要找好仲介可以與我聯繫！\\r\\n\\r\\n這房子有一些值得認識的地方!\\r\\n\\r\\n（房屋地圖是正確位置，可作區域參考依據）\\r\\n\\r\\n1. 屋內格局方正，有附雙人掀床有很多收納空間可以使用！收納絕對沒問題！\\r\\n\\r\\n2. 全屋通鋪拋光磁磚地面，方便清潔打理，每天乾乾淨淨回家隨時都是享受\\r\\n\\r\\n3. 全屋都已重新拉電！安全無隱患！這是租屋最易被忽略但超重要的點！\\r\\n\\r\\n4. 變頻空調，屋內空調吹了完全是享受！夏天誰沒在吹冷氣！舒服辣！\\r\\n\\r\\n5. 獨立浴室乾淨簡約通風，沒有發霉潮濕之跡象！\\r\\n\\r\\n6. 屋主配有免投幣洗衣機，現況兩間共用皆是女孩子，定期清潔超衛生！\\r\\n\\r\\n7. 距離捷運大直站290公尺，約4分鐘即可抵達！捷運文湖線，可快速抵達松山機場（一站），方便國際商務往來，並能直通內湖科學園區（兩站），要去哪都很方便\\r\\n\\r\\n8. 全家便利商店走路約3分鐘200公尺代收包裹非常方便！\\r\\n\\r\\n9. 走路8分鐘即有蝦皮智取店，包裹寄蝦皮就對了！\\r\\n\\r\\n10. 走路約8分鐘內有10個公車站牌，相當方便的地點！\\r\\n\\r\\n11. 距離ubike站大約6分鐘有3個站可租借，騎腳踏車出門超方便，又環保！\\r\\n\\r\\n12. 走路約10分鐘內擁抱6個公園永安公園、明水公園、直安公園、永直公園、培英公園，東南西北皆有公園可以散步運動，享受植物的芬多精\\r\\n\\r\\n13. 周邊有6間咖啡廳可供選擇，不必出遠門，也能把日常過得很精緻。！\\r\\n\\r\\n14. 附近有生活百貨、五金店、便利商店、市場、多家餐廳、飲料店、咖啡廳、電信業...應有盡有！\\r\\n\\r\\n15. 周邊有4間健身房可供選擇，讓生活更有規律跟自律！\\r\\n\\r\\n16. 早市大直市場走路約1分鐘76公尺就到達，日常購物超方便!\\r\\n\\r\\n17. 每月9000的租金可以住近捷運公園附近的套房又能租補、雙租補！租補一人3600元，租補的花一人不用6000，不用想都覺得相當划算！\\r\\n\\r\\n18. 屋主希望租給學生、生活單純之租客，看房前須出示工作證或是名片！（八大勿擾！！）\\r\\n\\r\\n19. 天使房東，不打擾，愛護每一個租客，好溝通！\\r\\n\\r\\n20. 有完整照片影片供您參考，會仔細挑選租客，歡迎誠意租客喜歡趕緊預約～\\r\\n\\r\\n((成交依行情收取一次性仲介費唷！))\\r\\n\\r\\n預約專線：0900-000-000\\r\\n\\r\\nLINE ID:（已移除）\",\n            conventionAdditional: null,\n        }",
+   "estate-direction": "{\n            labelsDirection: {\"a\":\"坐東朝西\",\"b\":\"坐南朝北\",\"c\":\"坐西朝東\",\"d\":\"坐北朝南\",\"e\":\"坐東南朝西北\",\"f\":\"坐東北朝西南\",\"g\":\"坐西南朝東北\",\"h\":\"坐西北朝東南\"},\n            direction: null,\n        }",
+   "is-registration": "\"y\"",
+   "ad-use-for": "\"\"",
+   "fees-amount-list": "{\"電費\":{\"amount\":\"TWD 6.00\",\"summer_amount\":\"\"},\"水費\":{\"amount\":\"\",\"summer_amount\":\"\"},\"瓦斯費\":{\"amount\":\"\",\"summer_amount\":\"\"},\"網路費\":{\"amount\":\"\",\"summer_amount\":\"\"},\"第四台\":{\"amount\":\"\",\"summer_amount\":\"\"},\"管理費\":{\"amount\":\"\",\"summer_amount\":\"\"},\"車位管理費\":{\"amount\":\"\",\"summer_amount\":\"\"},\"清潔費\":{\"amount\":\"\",\"summer_amount\":\"\"}}",
+   "common-community-list": "[]",
+   "custom-community-list": "[]",
+   "common-safety-list": "[]"
+  },
+  "spaces": [],
+  "contact": {
+   "name": "（已移除）",
+   "company": "禾大屋管",
+   "phone": "（已移除）",
+   "line": "（已移除）"
+  }
+ }
+}

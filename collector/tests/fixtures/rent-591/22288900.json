@@ -1,0 +1,681 @@
+{
+ "fetchedAt": "2026-11-06T16:28:26+0800",
+ "fetchedAtEpoch": 1793953706.5714,
+ "listItem": {
+  "id": 22288900,
+  "type": 1,
+  "kind": 1,
+  "kind_name": "整層住家",
+  "title": "可開火🌺傢俱齊全🌺新生北路三段🌺質感空間",
+  "photoList": [
+   "https://img1.591.com.tw/house/2026/10/21/179254976358396109.jpg!510x400.jpg",
+   "https://img1.591.com.tw/house/2026/10/21/179254976390419105.jpg!510x400.jpg",
+   "https://img2.591.com.tw/house/2026/10/21/179254976389285103.jpg!510x400.jpg",
+   "https://img1.591.com.tw/house/2026/10/21/179254976381950004.jpg!510x400.jpg",
+   "https://img1.591.com.tw/house/2026/10/21/179254976384036301.jpg!510x400.jpg",
+   "https://img2.591.com.tw/house/2026/10/21/179254976354386201.jpg!510x400.jpg",
+   "https://img1.591.com.tw/house/2026/10/21/179254976356040403.jpg!510x400.jpg",
+   "https://img2.591.com.tw/house/2026/10/21/179254976357740803.jpg!510x400.jpg",
+   "https://img2.591.com.tw/house/2026/10/21/179254976393193906.jpg!510x400.jpg",
+   "https://img1.591.com.tw/house/2026/10/21/179254976353865801.jpg!510x400.jpg",
+   "https://img1.591.com.tw/house/2026/10/21/179254976361049204.jpg!510x400.jpg"
+  ],
+  "url": "https://rent.591.com.tw/22288900",
+  "preferred": 1,
+  "price": "24,800",
+  "price_unit": "元/月",
+  "price_has_carport": 0,
+  "price_per": "2,189.1",
+  "price_per_unit": "元/坪/月",
+  "floor_name": "6F/12F",
+  "area_name": "8.9坪",
+  "layoutStr": "開放式格局",
+  "fitment_name": "簡易裝潢",
+  "community_name": "真善美大廈",
+  "community_id": 35200,
+  "address": "中山區-新生北路三段",
+  "tags": [
+   "新上架",
+   "拎包入住",
+   "近商圈",
+   "有電梯",
+   "隨時可遷入",
+   "可開伙"
+  ],
+  "refresh_tag_visible": 0,
+  "refresh_time": "3天前更新",
+  "browse_count": 5,
+  "role_name": "（已移除）",
+  "linkman": "（已移除）",
+  "good_house": 0,
+  "is_video": 0,
+  "is_ai_video": 0,
+  "ai_title_id": 0,
+  "show_ai_title": "",
+  "labels": [],
+  "surrounding": {
+   "type": ""
+  },
+  "land_type": "",
+  "ding_kind_alias_name": "整層住家",
+  "ding_kind_name": "整層住家",
+  "ding_rent_price": "<span class=\"layout\">開放式格局</span>，</span>",
+  "ground_type": [],
+  "sectionid": 3,
+  "regionid": 1,
+  "area": 8.9,
+  "mvip": 0,
+  "social_house": 0,
+  "cover": "https://img1.591.com.tw/house/2026/10/21/179254976358396109.jpg!400x300.jpg",
+  "price_contain_text": "",
+  "extra_fee": 1250,
+  "extra_fee_text": "(額外費用 1,250元/月)",
+  "diff_price": 0,
+  "original_price": "",
+  "down_price_percent": "0.0",
+  "mobile": "",
+  "has_ai_decorate": 0,
+  "move_in_txt": "家電家具全·享輕鬆入住體驗",
+  "feature_tag": "",
+  "extra_fee_text_big": "(有額外費用)",
+  "big_mode_tags": [
+   "新上架",
+   "拎包入住",
+   "近商圈",
+   "有電梯",
+   "隨時可遷入",
+   "可開伙"
+  ],
+  "default_big_cover": ""
+ },
+ "detail": {
+  "breadcrumb": [
+   {
+    "name": "台北市",
+    "id": 1,
+    "query": "region",
+    "link": "/?region=1"
+   },
+   {
+    "name": "中山區",
+    "id": 3,
+    "query": "section",
+    "link": "/?region=1&section=3"
+   },
+   {
+    "name": "整層住家",
+    "id": 1,
+    "query": "kind",
+    "link": "/?region=1&section=3&kind=1"
+   }
+  ],
+  "title": "可開火🌺傢俱齊全🌺新生北路三段🌺質感空間",
+  "status": "open",
+  "deposit": "二個月",
+  "kind": 1,
+  "relieved": 0,
+  "regionId": 1,
+  "sectionId": 3,
+  "shareInfo": {
+   "url": "https://www.591.com.tw/1R?salt=S8CVa&s=",
+   "from": "來自【591】",
+   "title": "台北市中山區，整層住家出租，24800元/月，詳情："
+  },
+  "dealText": "",
+  "dealTime": 0,
+  "endTime": "2026-12-04",
+  "browse": {
+   "pc": 0,
+   "mobile": 5
+  },
+  "tags": [
+   {
+    "id": 16,
+    "value": "新上架"
+   },
+   {
+    "id": 3,
+    "value": "拎包入住"
+   },
+   {
+    "id": 4,
+    "value": "近商圈"
+   },
+   {
+    "id": 10,
+    "value": "有電梯"
+   },
+   {
+    "id": 5,
+    "value": "隨時可遷入"
+   },
+   {
+    "id": 6,
+    "value": "可開伙"
+   }
+  ],
+  "price": "24,800",
+  "priceUnit": "元/月",
+  "navData": [
+   {
+    "title": "位置與周邊",
+    "key": "positionRound",
+    "active": 1
+   },
+   {
+    "title": "租住與設備",
+    "key": "service",
+    "active": 1
+   },
+   {
+    "title": "屋況介紹",
+    "key": "remark",
+    "active": 1
+   },
+   {
+    "title": "房屋詳情",
+    "key": "houseDetail",
+    "active": 1
+   },
+   {
+    "title": "自我介紹",
+    "key": "selfIntroduce",
+    "active": 1
+   },
+   {
+    "title": "房屋問答",
+    "key": "question",
+    "active": 1
+   }
+  ],
+  "priceCacheTxt": "",
+  "priceCache": [],
+  "info": [
+   {
+    "name": "格局",
+    "value": "開放式",
+    "key": "layout"
+   },
+   {
+    "name": "使用坪數",
+    "value": "8.875坪",
+    "key": "area"
+   },
+   {
+    "name": "樓層",
+    "value": "6F/12F",
+    "key": "floor"
+   },
+   {
+    "name": "型態",
+    "value": "電梯大樓",
+    "key": "shape"
+   }
+  ],
+  "publish": {
+   "id": 0,
+   "name": "",
+   "key": "",
+   "postTime": "此房屋在2天前發佈",
+   "updateTime": ""
+  },
+  "rooms": {
+   "title": "所有房間",
+   "key": "room",
+   "active": 0,
+   "data": []
+  },
+  "positionRound": {
+   "title": "位置與周邊",
+   "key": "positionRound",
+   "active": 1,
+   "communityName": "真善美大廈",
+   "communityId": 35200,
+   "address": "中山區新生北路三段",
+   "lat": 0,
+   "lng": 0,
+   "data": [
+    {
+     "name": "生活",
+     "key": "live",
+     "children": [
+      {
+       "type": "restaurant",
+       "name": "ST.JOSEPH RESTAURANT",
+       "distance": 37,
+       "distanceTxt": "距房屋約37公尺"
+      },
+      {
+       "type": "",
+       "name": "",
+       "distance": 0,
+       "distanceTxt": "附近有1家餐廳"
+      }
+     ]
+    }
+   ],
+   "mapData": [
+    {
+     "name": "交通",
+     "key": "traffic",
+     "children": [
+      {
+       "name": "捷運",
+       "key": "subway",
+       "children": []
+      },
+      {
+       "name": "公車",
+       "key": "bus",
+       "children": []
+      }
+     ]
+    },
+    {
+     "name": "生活",
+     "key": "live",
+     "children": [
+      {
+       "name": "購物",
+       "key": "shop",
+       "children": []
+      },
+      {
+       "name": "餐飲",
+       "key": "restaurant",
+       "children": [
+        {
+         "name": "ST.JOSEPH RESTAURANT",
+         "type": "restaurant",
+         "lat": 8.41e-05,
+         "lng": 0.0003191,
+         "distance": 37,
+         "trading_area_id": 0,
+         "trading_area_distance": 0
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "name": "教育",
+     "key": "education",
+     "children": [
+      {
+       "name": "國小",
+       "key": "primary",
+       "children": []
+      },
+      {
+       "name": "國中",
+       "key": "secondary",
+       "children": []
+      },
+      {
+       "name": "大學",
+       "key": "university",
+       "children": []
+      }
+     ]
+    }
+   ]
+  },
+  "service": {
+   "title": "租住與設備",
+   "key": "service",
+   "active": 1,
+   "facility": [
+    {
+     "key": "fridge",
+     "active": 1,
+     "name": "冰箱"
+    },
+    {
+     "key": "washer",
+     "active": 1,
+     "name": "洗衣機"
+    },
+    {
+     "key": "tv",
+     "active": 1,
+     "name": "電視"
+    },
+    {
+     "key": "cold",
+     "active": 1,
+     "name": "冷氣"
+    },
+    {
+     "key": "heater",
+     "active": 1,
+     "name": "熱水器"
+    },
+    {
+     "key": "bed",
+     "active": 1,
+     "name": "床"
+    },
+    {
+     "key": "closet",
+     "active": 1,
+     "name": "衣櫃"
+    },
+    {
+     "key": "fourth",
+     "active": 0,
+     "name": "第四台"
+    },
+    {
+     "key": "net",
+     "active": 0,
+     "name": "網路"
+    },
+    {
+     "key": "gas",
+     "active": 0,
+     "name": "天然瓦斯"
+    },
+    {
+     "key": "sofa",
+     "active": 1,
+     "name": "沙發"
+    },
+    {
+     "key": "table_chairs",
+     "active": 0,
+     "name": "桌椅"
+    },
+    {
+     "key": "balcony",
+     "active": 0,
+     "name": "陽台"
+    },
+    {
+     "key": "lift",
+     "active": 1,
+     "name": "電梯"
+    },
+    {
+     "key": "park",
+     "active": 0,
+     "name": "車位"
+    }
+   ],
+   "descData": [
+    {
+     "label": "最短租期",
+     "value": "一年"
+    },
+    {
+     "label": "身份要求",
+     "value": "學生、上班族、家庭"
+    },
+    {
+     "label": "可遷入日",
+     "value": "可隨時遷入"
+    },
+    {
+     "label": "養寵物",
+     "value": "不可養寵物"
+    },
+    {
+     "label": "開伙",
+     "value": "可開伙"
+    }
+   ]
+  },
+  "preference": {
+   "title": "優選理由",
+   "active": 1,
+   "footnote": "還有1個選擇本房的理由",
+   "data": [
+    {
+     "id": 1,
+     "name": "產權有保障",
+     "text": "已在地政局辦理建物產權登記，選擇更安心",
+     "icon": "https://s.591.com.tw/build/static/app/rent/perfer_01.png"
+    },
+    {
+     "id": 3,
+     "name": "拎包入住",
+     "text": "滿足90%的日常所需設備，享輕鬆入住體驗",
+     "icon": "https://s.591.com.tw/build/static/app/rent/perfer_03.png"
+    },
+    {
+     "id": 4,
+     "name": "7日上新",
+     "text": "2天前發佈，租到概率高",
+     "icon": "https://s.591.com.tw/build/static/app/rent/perfer_04.png"
+    },
+    {
+     "id": 8,
+     "name": "超棒生活機能",
+     "text": "周邊有百貨公司/傳統市場/公園綠地/醫療機構/學校",
+     "icon": "https://s.591.com.tw/build/static/app/rent/perfer_08.png"
+    }
+   ]
+  },
+  "remark": {
+   "title": "屋況介紹",
+   "key": "remark",
+   "active": 1,
+   "content": "<p dir=\"auto\"><span style=\"font-size: 14px; color: rgb(51, 51, 51); background-color: rgb(255, 255, 255);\">​</span><span style=\"font-size: 29px; color: red; background-color: yellow;\"><strong>房屋特色近</strong></span></p><p dir=\"auto\"><span style=\"font-size: 29px; color: red;\"><strong>​中​樓​層​，​視​野​不​錯​，​白​天​自​然​光​很​充​足​。​</strong></span></p><p dir=\"auto\"><span style=\"font-size: 29px; color: red;\"><strong>​【​出​門​很​方​便​】​&nbsp;​&nbsp;​</strong></span></p><p dir=\"auto\"><span style=\"font-size: 29px; color: red;\"><strong>​走​路​到​中​山​國​小​站約​4​6​2​公​尺​，​附​近​​吃​飯​和​購​物​都​很​便​利​。​</strong></span></p><p dir=\"auto\"><span style=\"font-size: 29px; color: red;\"><strong>​【​這​間​房​子​的​模​樣​】​&nbsp;​&nbsp;​</strong></span></p><p dir=\"auto\"><span style=\"font-size: 29px; color: red;\"><strong>​8​.​8​7​5​坪​，​簡​裝​直​接​入​住​。​家​具​齊​全​，​有​床​、​衣​櫃​、​沙​發​、​洗​衣​機​、​冰​箱​、​電​視​、​冷​氣​、​熱​水​器​，​還​有​電​梯​，​出​入​輕​鬆​。</strong></span></p><p dir=\"auto\"><span style=\"font-size: 29px; color: rgb(255, 192, 0);\"><strong>~~歡迎來電賞屋~~</strong></span></p><p dir=\"auto\"><span style=\"font-size: 29px; color: rgb(68, 114, 196);\"><strong>洽0900-000-000某先生</strong></span></p><p dir=\"auto\"><span style=\"font-size: 29px; color: rgb(68, 114, 196);\"><strong>LINE&nbsp;ID-wang681208</strong></span></p><p dir=\"auto\"><span style=\"font-size: 29px; color: rgb(255, 192, 0);\"><strong>歡迎點入我的店舖！有更多物件讓擇！</strong></span><span style=\"font-size: 29px; color: red;\"><strong>歡迎買賣委託!竭誠為您服務！</strong></span></p><p dir=\"auto\"><span style=\"font-size: 29px; color: black;\"><strong>21&nbsp;世紀承德加盟店</strong></span></p><p dir=\"auto\"><span style=\"font-size: 29px; color: black;\"><strong>經紀人證號</strong></span></p><p dir=\"auto\"><span style=\"font-size: 29px; color: black;\"><strong>(00)北縣字第000000號&nbsp;吳祖鈞</strong></span></p>\r\n附近有便利商店、傳統市場、百貨公司、公園綠地、學校、醫療機構、夜市。"
+  },
+  "houseDetail": {
+   "title": "房屋詳情",
+   "key": "houseDetail",
+   "active": 1
+  },
+  "costData": {
+   "title": "房屋價格",
+   "active": 1,
+   "data": [
+    {
+     "name": "租金",
+     "value": "24,800元/月",
+     "key": "rentPrice"
+    },
+    {
+     "name": "押金",
+     "value": "二個月",
+     "key": "deposit"
+    },
+    {
+     "name": "服務費",
+     "value": "收取服務費",
+     "key": "serviceFee"
+    },
+    {
+     "name": "管理費",
+     "value": "1,250元/月",
+     "key": "manageprice"
+    }
+   ]
+  },
+  "infoData": {
+   "title": "基礎資料",
+   "active": 1,
+   "data": [
+    {
+     "name": "產權登記",
+     "value": "房屋已辦產權登記",
+     "key": "hasCertificate",
+     "alias": "",
+     "cate": 1
+    },
+    {
+     "name": "法定用途",
+     "value": "商業用",
+     "key": "purpose",
+     "alias": "",
+     "cate": 2
+    },
+    {
+     "name": "可使用面積",
+     "value": "8.875坪",
+     "key": "area",
+     "alias": "",
+     "cate": 1
+    },
+    {
+     "name": "建物面積",
+     "value": "8.88坪",
+     "key": "buildArea",
+     "alias": "(不含公設)",
+     "cate": 2
+    },
+    {
+     "name": "權狀坪數",
+     "value": "11.329坪",
+     "key": "area_right",
+     "alias": "",
+     "cate": 1
+    },
+    {
+     "name": "屋齡",
+     "value": "45年",
+     "key": "age",
+     "alias": "",
+     "cate": 2
+    },
+    {
+     "name": "電梯",
+     "value": "有",
+     "key": "lift",
+     "alias": "",
+     "cate": 1
+    },
+    {
+     "name": "裝潢程度",
+     "value": "簡易裝潢",
+     "key": "decorate",
+     "alias": "",
+     "cate": 2
+    },
+    {
+     "name": "其他特色",
+     "value": "新上架、拎包入住、近商圈、有電梯、隨時可遷入、可開伙",
+     "key": "tags",
+     "alias": "",
+     "cate": 2
+    }
+   ],
+   "hasCertificate": 2
+  },
+  "questionData": {
+   "title": "房屋問答",
+   "key": "question",
+   "active": 1
+  },
+  "linkInfo": {
+   "avatar": "（已移除）",
+   "chargeTxt": "$: 仲介, 收服務費",
+   "name": "（已移除）",
+   "role": 3,
+   "roleName": "仲介",
+   "roleTxt": "經紀業: 昌亞不動產股份有限公司",
+   "certificateStatus": 2,
+   "certificateTxt": "（已移除）",
+   "line": "",
+   "imUid": 1204258,
+   "imName": "（已移除）",
+   "isTransferTel": 0,
+   "mobile": "（已移除）",
+   "phone": "",
+   "uid": 1204258,
+   "warnmsg": 0,
+   "tips": "有1人正在查看此房屋",
+   "shopVolume": 3,
+   "shopStatus": 2,
+   "shopId": 13757,
+   "rentNum": 3,
+   "saleNum": 10,
+   "skillCases": [],
+   "skillWork": [
+    "豪宅/別墅",
+    "店面商辦",
+    "電梯大樓",
+    "透天厝",
+    "社區住宅"
+   ],
+   "isAgent": 0,
+   "isGoldAgent": 0,
+   "labelInfo": [
+    "歷史已成交57筆",
+    "在售物件10筆·在租物件3筆"
+   ],
+   "isServiceFee": 1,
+   "isrecmoney": "收服務費"
+  },
+  "favData": {
+   "thumb": "https://img2.591.com.tw/house/2026/10/21/179254976358396109.jpg!190x150.water2.jpg",
+   "title": "可開火🌺傢俱齊全🌺新生北路三段🌺質感空間",
+   "layout": "開放式格局",
+   "address": "台北市中山區新生北路三段",
+   "price": 24800,
+   "area": 8.875,
+   "kindTxt": "整層住家",
+   "posttime": 1793767874,
+   "count": 0,
+   "mvip": 0,
+   "mrecom": 0,
+   "socialHouse": "0",
+   "other": {
+    "icon": "publish",
+    "desc": "11-04發佈"
+   }
+  },
+  "gtm_detail_data": {
+   "item_id": "R22288900",
+   "item_name": "可開火🌺傢俱齊全🌺新生北路三段🌺質感空間",
+   "region_name": "台北市",
+   "section_name": "中山區",
+   "kind_name": "整層住家",
+   "price_name": 24800,
+   "shape_name": "電梯大樓",
+   "layout_name": "開放式",
+   "area_name": 8.875,
+   "floor_name": "6F",
+   "facility_name": "冰箱,洗衣機,電視,冷氣,熱水器,床,衣櫃,沙發,電梯",
+   "label_name": "新上架,拎包入住,近商圈,有電梯,隨時可遷入,可開伙",
+   "notice_name": "",
+   "life_name": "",
+   "fitment_name": "",
+   "house_age_name": "",
+   "direction_name": ""
+  },
+  "otherInfo": {
+   "decorate": 2,
+   "decorate_time": 0,
+   "decorateDesc": "簡易裝潢"
+  },
+  "meta": {
+   "title": "{{title}} - 591租屋網",
+   "keywords": "{{title}},台北市中山區整層住家出租,591租屋網",
+   "description": "台北市中山區整層住家出租：租金?元/月，面積?坪，位於新生北路三段，更多出租詳情，就上591租屋網！",
+   "ogimage": "https://img2.591.com.tw/house/2026/10/21/179254976358396109.jpg!730x460.water2.jpg"
+  },
+  "extra_fee_text": "另有額外費用1250元/月",
+  "rent_calculation_data": {
+   "rent_price_text": "24,800元/月",
+   "rent_price": 24800,
+   "deposit": "二個月租金",
+   "service_fee": "收取服務費",
+   "carport_price": 0,
+   "carport_price_text": "無車位",
+   "price_has_carport": false,
+   "water_fee": 0,
+   "water_fee_type": "",
+   "has_water_fee_custom": true,
+   "electric_fee_type": "",
+   "electric_fee": 0,
+   "has_electric_fee_custom": true,
+   "manage_fee": 1250,
+   "manage_fee_text": "1,250元/月",
+   "has_manage_fee_custom": false,
+   "price_contain_text": "",
+   "one_time_expenditure": "49,600",
+   "one_time_expenditure_tip": "未包含服務費"
+  }
+ }
+}

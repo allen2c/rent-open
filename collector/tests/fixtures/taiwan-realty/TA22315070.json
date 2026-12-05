@@ -1,0 +1,112 @@
+{
+ "fetchedAt": "2026-11-06T23:17:49+0800",
+ "fetchedAtEpoch": 1793978269.7680588,
+ "listItem": {
+  "mandate_number": "TA22315070",
+  "name": "(出租)內三翡翠城3房公寓",
+  "city": "taipei",
+  "city_cn": "台北市",
+  "zone": "內湖區",
+  "address": "內湖路三段",
+  "kind": 1,
+  "usages": [
+   1
+  ],
+  "original_price": 35000,
+  "current_price": 35000,
+  "discount_percentage": 0,
+  "full_building_ping": 36.66,
+  "land_ping": 10.59,
+  "bedrooms": 3,
+  "living_rooms": 2,
+  "bathrooms": 1,
+  "floor": "4/5樓",
+  "images": [
+   {
+    "url": "https://img.twhg.com.tw/admin/images/OB01/TAC2/TA2231507014685596716ac1c74c4e50a.jpg"
+   }
+  ],
+  "environment_feature_tags": [],
+  "third_party_feature_tags": [],
+  "update_date": "2026-10-04 11:13:45"
+ },
+ "detail": {
+  "mandate_number": "TA22315070",
+  "city": "taipei",
+  "zone": "內湖區",
+  "zip": "114",
+  "name": "(出租)內三翡翠城3房公寓",
+  "current_price": 35000,
+  "deposit": "2個月",
+  "kind": 1,
+  "usages": [
+   1
+  ],
+  "house_year": "45年11月",
+  "floor": "4-4/5樓",
+  "full_building_ping": 36.66,
+  "land_ping": 10.59,
+  "layout": "3房2廳1衛",
+  "address": "台北市內湖區內湖路三段",
+  "orientation": "座南朝北",
+  "community_name": "",
+  "community_id": "",
+  "partition_material": "水泥",
+  "build_registration": "是",
+  "roof_build": "否",
+  "dark_room": "是",
+  "side_room": "否",
+  "usage_restrictions": "不可養寵物,不限性別",
+  "furniture": "",
+  "key_renting_point": "",
+  "images": [
+   "https://img.twhg.com.tw/admin/images/OB01/TAC2/TA2231507014685596716ac1c74c4e50a.jpg",
+   "https://img.twhg.com.tw/admin/images/OB01/TAC2/TA2231507019458946416ac1c74c578d7.jpg",
+   "https://img.twhg.com.tw/admin/images/OB01/TAC2/TA223150704485933586ac1c74c6cd95.jpg",
+   "https://img.twhg.com.tw/admin/images/OB01/TAC2/TA223150704109011626ac1c74c643f7.jpg",
+   "https://img.twhg.com.tw/admin/images/OB01/TAC2/TA2231507014788254456ac1c74c6eff5.jpg",
+   "https://img.twhg.com.tw/admin/images/OB01/TAC2/TA2231507017625248616ac1c74cd6d85.jpg",
+   "https://img.twhg.com.tw/admin/images/OB01/TAC2/TA2231507013823378186ac1c74cc5271.jpg",
+   "https://img.twhg.com.tw/admin/images/OB01/TAC2/TA22315070768706586ac1c74ceb0ac.jpg",
+   "https://img.twhg.com.tw/admin/images/OB01/TAC2/TA223150704923678106ac1c74c65268.jpg"
+  ],
+  "guji": {
+   "base_pic": "",
+   "gujiImages": [],
+   "kind": 1
+  },
+  "date_move_in": "面議",
+  "parking": "無車位",
+  "management": "無",
+  "has_elevator": "無",
+  "third_party_feature_tags": [],
+  "agent_details": {
+   "info": {
+    "display": true,
+    "number": "（已移除）",
+    "name": "（已移除）",
+    "license_number": "（已移除）",
+    "mobile": "（已移除）",
+    "photo": "（已移除）",
+    "line_id": "（已移除）"
+   },
+   "company": {
+    "name": "眾富金不動產仲介有限公司",
+    "department": {
+     "name": "內湖特許加盟店",
+     "phone": "0900-000-000",
+     "address": "台北市內湖區成功路四段73號",
+     "store_number": "TAC2"
+    }
+   },
+   "broker": {
+    "name": "（已移除）",
+    "license_number": "（已移除）"
+   }
+  },
+  "coordinates": {
+   "longitude": 0,
+   "latitude": 0
+  }
+ }
+}

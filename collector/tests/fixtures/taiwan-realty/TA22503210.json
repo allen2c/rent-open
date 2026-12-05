@@ -1,0 +1,115 @@
+{
+ "fetchedAt": "2026-11-06T23:17:52+0800",
+ "fetchedAtEpoch": 1793978272.741492,
+ "listItem": {
+  "mandate_number": "TA22503210",
+  "name": "榮星花園大套房/可租補/限單身",
+  "city": "taipei",
+  "city_cn": "台北市",
+  "zone": "中山區",
+  "address": "龍江路",
+  "kind": 1,
+  "usages": [
+   1
+  ],
+  "original_price": 19800,
+  "current_price": 19800,
+  "discount_percentage": 0,
+  "full_building_ping": 13.89,
+  "land_ping": 0,
+  "bedrooms": 1,
+  "living_rooms": 1,
+  "bathrooms": 1,
+  "floor": "3/4樓",
+  "images": [
+   {
+    "url": "https://img.twhg.com.tw/admin/images/OB01/TAE6/TA2250321020250434656a462c948a688.jpg"
+   }
+  ],
+  "environment_feature_tags": [
+   2,
+   3,
+   5
+  ],
+  "third_party_feature_tags": [],
+  "update_date": "2026-07-02 17:15:30"
+ },
+ "detail": {
+  "mandate_number": "TA22503210",
+  "city": "taipei",
+  "zone": "中山區",
+  "zip": "104",
+  "name": "榮星花園大套房/可租補/限單身",
+  "current_price": 19800,
+  "deposit": "面議",
+  "kind": 1,
+  "usages": [
+   1
+  ],
+  "house_year": "49年8月",
+  "floor": "3-3/4樓",
+  "full_building_ping": 13.89,
+  "land_ping": 0,
+  "layout": "1房1廳1衛",
+  "address": "台北市中山區龍江路",
+  "orientation": "",
+  "community_name": "",
+  "community_id": "",
+  "partition_material": "無隔間",
+  "build_registration": "是",
+  "roof_build": "否",
+  "dark_room": "是",
+  "side_room": "否",
+  "usage_restrictions": "不限性別",
+  "furniture": "",
+  "key_renting_point": "格局方正、獨立陽台 採光通風佳 步行約8~10分鐘到中山國中捷運站 家俱家電一應俱全 附近超商、餐飲、商圈、生活機能成熟 鄰近榮星花園、休閒散步好去處",
+  "images": [
+   "https://img.twhg.com.tw/admin/images/OB01/TAE6/TA2250321020250434656a462c948a688.jpg",
+   "https://img.twhg.com.tw/admin/images/OB01/TAE6/TA2250321012464486866a462c93e3ae4.jpg",
+   "https://img.twhg.com.tw/admin/images/OB01/TAE6/TA225032107901761246a462c94695f8.jpg",
+   "https://img.twhg.com.tw/admin/images/OB01/TAE6/TA225032104792263916a462c9485db4.jpg",
+   "https://img.twhg.com.tw/admin/images/OB01/TAE6/TA225032106751198446a462c9321abc.jpg",
+   "https://img.twhg.com.tw/admin/images/OB01/TAE6/TA22503210478094436a462c9474929.jpg",
+   "https://img.twhg.com.tw/admin/images/OB01/TAE6/TA2250321013550540116a462c94b7871.jpg",
+   "https://img.twhg.com.tw/admin/images/OB01/TAE6/TA225032103145485186a462c956dfbf.jpg"
+  ],
+  "guji": {
+   "base_pic": "//img.twhg.com.tw/admin/images/OB01/TAE6/TA225032100120260702171830.jpg",
+   "gujiImages": [],
+   "kind": 3
+  },
+  "date_move_in": "面議",
+  "parking": "無車位",
+  "management": "無",
+  "has_elevator": "無",
+  "third_party_feature_tags": [],
+  "agent_details": {
+   "info": {
+    "display": false,
+    "number": "（已移除）",
+    "name": "",
+    "license_number": "",
+    "mobile": "",
+    "photo": "",
+    "line_id": ""
+   },
+   "company": {
+    "name": "百合國際不動產仲介經紀有限公司",
+    "department": {
+     "name": "南港經貿特許加盟店",
+     "phone": "0900-000-000",
+     "address": "台北市南港區經貿二路157巷36弄62號",
+     "store_number": "TAE6"
+    }
+   },
+   "broker": {
+    "name": "（已移除）",
+    "license_number": "（已移除）"
+   }
+  },
+  "coordinates": {
+   "longitude": 121.541085,
+   "latitude": 25.067657
+  }
+ }
+}

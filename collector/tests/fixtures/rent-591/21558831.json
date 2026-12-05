@@ -1,0 +1,1631 @@
+{
+ "fetchedAt": "2026-11-06T16:28:28+0800",
+ "fetchedAtEpoch": 1793953708.673395,
+ "listItem": {
+  "id": 21558831,
+  "type": 1,
+  "kind": 1,
+  "kind_name": "整層住家",
+  "title": "【好宅租管】阿曼風雅",
+  "photoList": [
+   "https://img1.591.com.tw/house/2026/04/08/177562757742033909.jpg!510x400.jpg",
+   "https://img2.591.com.tw/house/2026/04/08/177562757663890307.jpg!510x400.jpg",
+   "https://img1.591.com.tw/house/2026/04/08/177562757708612308.jpg!510x400.jpg",
+   "https://img1.591.com.tw/house/2026/04/08/177562757622235301.jpg!510x400.jpg",
+   "https://img2.591.com.tw/house/2026/04/08/177562757682373308.jpg!510x400.jpg",
+   "https://img2.591.com.tw/house/2026/04/08/177562757762507602.jpg!510x400.jpg"
+  ],
+  "url": "https://rent.591.com.tw/21558831",
+  "preferred": 0,
+  "price": "35,000",
+  "price_unit": "元/月",
+  "price_has_carport": 0,
+  "price_per": 0,
+  "price_per_unit": "元/坪/月",
+  "floor_name": "8F/8F",
+  "area_name": "15坪",
+  "layoutStr": "1房1廳",
+  "fitment_name": "高檔裝潢",
+  "community_name": "阿曼風雅華廈",
+  "community_id": 4599,
+  "address": "中山區-民生東路一段70巷",
+  "tags": [
+   "近捷運",
+   "有電梯",
+   "隨時可遷入",
+   "可開伙"
+  ],
+  "refresh_tag_visible": 0,
+  "refresh_time": "3天前更新",
+  "browse_count": 8,
+  "role_name": "（已移除）",
+  "linkman": "（已移除）",
+  "good_house": 0,
+  "is_video": 0,
+  "is_ai_video": 0,
+  "ai_title_id": 0,
+  "show_ai_title": "",
+  "labels": [],
+  "surrounding": {
+   "type": "metro",
+   "desc": "距中山國小",
+   "distance": "492公尺"
+  },
+  "land_type": "",
+  "ding_kind_alias_name": "整層住家",
+  "ding_kind_name": "整層住家",
+  "ding_rent_price": "<span class=\"layout\">1房1廳1衛</span>，</span>",
+  "ground_type": [],
+  "sectionid": 3,
+  "regionid": 1,
+  "area": 15,
+  "mvip": 0,
+  "social_house": 0,
+  "cover": "https://img2.591.com.tw/house/2026/04/08/177562757742033909.jpg!400x300.jpg",
+  "price_contain_text": "",
+  "extra_fee": 3035,
+  "extra_fee_text": "(額外費用 3,035元/月)",
+  "diff_price": 0,
+  "original_price": "",
+  "down_price_percent": "0.0",
+  "mobile": "",
+  "has_ai_decorate": 0,
+  "move_in_txt": "",
+  "feature_tag": "",
+  "extra_fee_text_big": "(有額外費用)",
+  "big_mode_tags": [
+   "近捷運",
+   "有電梯",
+   "隨時可遷入",
+   "可開伙"
+  ],
+  "default_big_cover": ""
+ },
+ "detail": {
+  "breadcrumb": [
+   {
+    "name": "台北市",
+    "id": 1,
+    "query": "region",
+    "link": "/?region=1"
+   },
+   {
+    "name": "中山區",
+    "id": 3,
+    "query": "section",
+    "link": "/?region=1&section=3"
+   },
+   {
+    "name": "整層住家",
+    "id": 1,
+    "query": "kind",
+    "link": "/?region=1&section=3&kind=1"
+   }
+  ],
+  "title": "【好宅租管】阿曼風雅",
+  "status": "open",
+  "deposit": "面議",
+  "kind": 1,
+  "relieved": 0,
+  "regionId": 1,
+  "sectionId": 3,
+  "shareInfo": {
+   "url": "https://www.591.com.tw/1R?salt=SIIJf&s=",
+   "from": "來自【591】",
+   "title": "台北市中山區，整層住家出租，35000元/月，詳情："
+  },
+  "dealText": "",
+  "dealTime": 0,
+  "endTime": "2026-11-11",
+  "browse": {
+   "pc": 1,
+   "mobile": 7
+  },
+  "tags": [
+   {
+    "id": 2,
+    "value": "近捷運"
+   },
+   {
+    "id": 10,
+    "value": "有電梯"
+   },
+   {
+    "id": 5,
+    "value": "隨時可遷入"
+   },
+   {
+    "id": 6,
+    "value": "可開伙"
+   }
+  ],
+  "price": "35,000",
+  "priceUnit": "元/月",
+  "navData": [
+   {
+    "title": "位置與周邊",
+    "key": "positionRound",
+    "active": 1
+   },
+   {
+    "title": "租住與設備",
+    "key": "service",
+    "active": 1
+   },
+   {
+    "title": "屋況介紹",
+    "key": "remark",
+    "active": 1
+   },
+   {
+    "title": "房屋詳情",
+    "key": "houseDetail",
+    "active": 1
+   },
+   {
+    "title": "自我介紹",
+    "key": "selfIntroduce",
+    "active": 1
+   },
+   {
+    "title": "房屋問答",
+    "key": "question",
+    "active": 1
+   }
+  ],
+  "priceCacheTxt": "",
+  "priceCache": [],
+  "info": [
+   {
+    "name": "格局",
+    "value": "1房1廳1衛",
+    "key": "layout"
+   },
+   {
+    "name": "使用坪數",
+    "value": "15坪",
+    "key": "area"
+   },
+   {
+    "name": "樓層",
+    "value": "8F/8F",
+    "key": "floor"
+   },
+   {
+    "name": "型態",
+    "value": "電梯大樓",
+    "key": "shape"
+   }
+  ],
+  "publish": {
+   "id": 0,
+   "name": "",
+   "key": "",
+   "postTime": "此房屋在7月2日發佈",
+   "updateTime": "3天前更新"
+  },
+  "rooms": {
+   "title": "所有房間",
+   "key": "room",
+   "active": 0,
+   "data": []
+  },
+  "positionRound": {
+   "title": "位置與周邊",
+   "key": "positionRound",
+   "active": 1,
+   "communityName": "阿曼風雅華廈",
+   "communityId": 4599,
+   "address": "中山區民生東路一段70巷",
+   "lat": "25.0583679",
+   "lng": "121.5273582",
+   "data": [
+    {
+     "name": "交通",
+     "key": "traffic",
+     "children": [
+      {
+       "type": "subway",
+       "name": "中山國小站",
+       "distance": 492,
+       "distanceTxt": "距房屋約492公尺"
+      },
+      {
+       "type": "bus",
+       "name": "中山里(民生)站",
+       "distance": 53,
+       "distanceTxt": "距房屋約53公尺"
+      },
+      {
+       "type": "subway",
+       "name": "行天宮站",
+       "distance": 605,
+       "distanceTxt": "距房屋約605公尺"
+      }
+     ]
+    },
+    {
+     "name": "生活",
+     "key": "live",
+     "children": [
+      {
+       "type": "restaurant",
+       "name": "帆",
+       "distance": 91,
+       "distanceTxt": "距房屋約91公尺"
+      },
+      {
+       "type": "shop",
+       "name": "杰德食品股份有限公司",
+       "distance": 253,
+       "distanceTxt": "距房屋約253公尺"
+      },
+      {
+       "type": "",
+       "name": "",
+       "distance": 0,
+       "distanceTxt": "附近有20家購物中心，20家餐廳"
+      }
+     ]
+    },
+    {
+     "name": "教育",
+     "key": "education",
+     "children": [
+      {
+       "type": "university",
+       "name": "台北大學民生校區",
+       "distance": 189,
+       "distanceTxt": "距房屋約189公尺"
+      },
+      {
+       "type": "secondary",
+       "name": "臺北市立新興國民中學",
+       "distance": 421,
+       "distanceTxt": "距房屋約421公尺"
+      },
+      {
+       "type": "",
+       "name": "",
+       "distance": 0,
+       "distanceTxt": "附近有13所國小，11所國中，4所大學"
+      }
+     ]
+    }
+   ],
+   "mapData": [
+    {
+     "name": "交通",
+     "key": "traffic",
+     "children": [
+      {
+       "name": "捷運",
+       "key": "subway",
+       "children": [
+        {
+         "name": "中山國小站",
+         "type": "subway_station",
+         "lat": 25.062712299999998,
+         "lng": 121.5264705,
+         "distance": 492,
+         "trading_area_id": 66133,
+         "trading_area_distance": 418
+        },
+        {
+         "name": "行天宮站",
+         "type": "subway_station",
+         "lat": 25.05971749083586,
+         "lng": 121.53317461388944,
+         "distance": 605,
+         "trading_area_id": 0,
+         "trading_area_distance": 0
+        },
+        {
+         "name": "雙連站",
+         "type": "subway_station",
+         "lat": 25.057778799999998,
+         "lng": 121.52066709999998,
+         "distance": 678,
+         "trading_area_id": 0,
+         "trading_area_distance": 0
+        },
+        {
+         "name": "松江南京站",
+         "type": "subway_station",
+         "lat": 25.0519821,
+         "lng": 121.5330819,
+         "distance": 915,
+         "trading_area_id": 66124,
+         "trading_area_distance": 244
+        },
+        {
+         "name": "民權西路站",
+         "type": "subway_station",
+         "lat": 25.0628632,
+         "lng": 121.51972130000001,
+         "distance": 918,
+         "trading_area_id": 66133,
+         "trading_area_distance": 269
+        },
+        {
+         "name": "中山站",
+         "type": "subway_station",
+         "lat": 25.052685,
+         "lng": 121.52039099999999,
+         "distance": 945,
+         "trading_area_id": 0,
+         "trading_area_distance": 0
+        },
+        {
+         "name": "大橋頭站",
+         "type": "subway_station",
+         "lat": 25.0630769,
+         "lng": 121.5135995,
+         "distance": 1482,
+         "trading_area_id": 0,
+         "trading_area_distance": 0
+        },
+        {
+         "name": "善導寺站",
+         "type": "subway_station",
+         "lat": 25.0448491,
+         "lng": 121.52336039999999,
+         "distance": 1557,
+         "trading_area_id": 0,
+         "trading_area_distance": 0
+        },
+        {
+         "name": "圓山站",
+         "type": "subway_station",
+         "lat": 25.07135,
+         "lng": 121.52011999999999,
+         "distance": 1618,
+         "trading_area_id": 0,
+         "trading_area_distance": 0
+        },
+        {
+         "name": "迪化街站",
+         "type": "subway_station",
+         "lat": 25.0570183,
+         "lng": 121.5110207,
+         "distance": 1653,
+         "trading_area_id": null,
+         "trading_area_distance": null
+        },
+        {
+         "name": "台北車站",
+         "type": "subway_station",
+         "lat": 25.04625,
+         "lng": 121.51753000000001,
+         "distance": 1673,
+         "trading_area_id": 66109,
+         "trading_area_distance": 200
+        },
+        {
+         "name": "延平一站(南京)",
+         "type": "subway_station",
+         "lat": 25.053787,
+         "lng": 121.51130599999999,
+         "distance": 1696,
+         "trading_area_id": 0,
+         "trading_area_distance": 0
+        },
+        {
+         "name": "中山國中站",
+         "type": "subway_station",
+         "lat": 25.060779999999998,
+         "lng": 121.54420760000001,
+         "distance": 1719,
+         "trading_area_id": 0,
+         "trading_area_distance": 0
+        },
+        {
+         "name": "南京復興站",
+         "type": "subway_station",
+         "lat": 25.0520785,
+         "lng": 121.544009,
+         "distance": 1818,
+         "trading_area_id": 0,
+         "trading_area_distance": 0
+        },
+        {
+         "name": "忠孝新生站",
+         "type": "subway_station",
+         "lat": 25.042361,
+         "lng": 121.5328968,
+         "distance": 1866,
+         "trading_area_id": null,
+         "trading_area_distance": null
+        },
+        {
+         "name": "北門站",
+         "type": "subway_station",
+         "lat": 25.049284999999998,
+         "lng": 121.510278,
+         "distance": 1996,
+         "trading_area_id": 0,
+         "trading_area_distance": 0
+        }
+       ]
+      },
+      {
+       "name": "公車",
+       "key": "bus",
+       "children": [
+        {
+         "name": "中山里(民生)站",
+         "type": "bus_station",
+         "lat": 25.057956200000003,
+         "lng": 121.52710809999998,
+         "distance": 53,
+         "trading_area_id": 0,
+         "trading_area_distance": 0
+        },
+        {
+         "name": "中山老人住宅站",
+         "type": "bus_station",
+         "lat": 25.0571666,
+         "lng": 121.52736519999998,
+         "distance": 134,
+         "trading_area_id": 0,
+         "trading_area_distance": 0
+        },
+        {
+         "name": "聚盛里站",
+         "type": "bus_station",
+         "lat": 25.058698,
+         "lng": 121.525611,
+         "distance": 180,
+         "trading_area_id": 66112,
+         "trading_area_distance": 478
+        },
+        {
+         "name": "中原街口(老人住宅)站",
+         "type": "bus_station",
+         "lat": 25.0581554,
+         "lng": 121.5291593,
+         "distance": 183,
+         "trading_area_id": 0,
+         "trading_area_distance": 0
+        },
+        {
+         "name": "華泰飯店站",
+         "type": "bus_station",
+         "lat": 25.057236999999997,
+         "lng": 121.525413,
+         "distance": 233,
+         "trading_area_id": 0,
+         "trading_area_distance": 0
+        },
+        {
+         "name": "民生東路口站",
+         "type": "bus_station",
+         "lat": 25.0587707,
+         "lng": 121.5301526,
+         "distance": 286,
+         "trading_area_id": 0,
+         "trading_area_distance": 0
+        },
+        {
+         "name": "新興國中(新生)站",
+         "type": "bus_station",
+         "lat": 25.061381,
+         "lng": 121.527698,
+         "distance": 337,
+         "trading_area_id": 66112,
+         "trading_area_distance": 224
+        },
+        {
+         "name": "新興國中站",
+         "type": "bus_station",
+         "lat": 25.060991899999998,
+         "lng": 121.5256632,
+         "distance": 339,
+         "trading_area_id": 66133,
+         "trading_area_distance": 417
+        },
+        {
+         "name": "捷運行天宮站(民生東路)",
+         "type": "bus_station",
+         "lat": 25.058079799999998,
+         "lng": 121.5320462,
+         "distance": 474,
+         "trading_area_id": 0,
+         "trading_area_distance": 0
+        },
+        {
+         "name": "捷運中山國小站",
+         "type": "bus_station",
+         "lat": 25.0627069,
+         "lng": 121.5259578,
+         "distance": 503,
+         "trading_area_id": 66133,
+         "trading_area_distance": 367
+        },
+        {
+         "name": "國賓飯店站",
+         "type": "bus_station",
+         "lat": 25.05612,
+         "lng": 121.52295000000001,
+         "distance": 510,
+         "trading_area_id": 0,
+         "trading_area_distance": 0
+        },
+        {
+         "name": "台泥大樓(馬偕醫院)站",
+         "type": "bus_station",
+         "lat": 25.0606452,
+         "lng": 121.52279709999999,
+         "distance": 525,
+         "trading_area_id": 66133,
+         "trading_area_distance": 294
+        },
+        {
+         "name": "吉林國小站",
+         "type": "bus_station",
+         "lat": 25.054225,
+         "lng": 121.530052,
+         "distance": 535,
+         "trading_area_id": 66124,
+         "trading_area_distance": 413
+        },
+        {
+         "name": "捷運行天宮站(松江路)",
+         "type": "bus_station",
+         "lat": 25.0576688,
+         "lng": 121.53314619999999,
+         "distance": 589,
+         "trading_area_id": 66124,
+         "trading_area_distance": 425
+        },
+        {
+         "name": "欣欣大眾公司站",
+         "type": "bus_station",
+         "lat": 25.053376999999998,
+         "lng": 121.525314,
+         "distance": 592,
+         "trading_area_id": 0,
+         "trading_area_distance": 0
+        },
+        {
+         "name": "民權中山路口站",
+         "type": "bus_station",
+         "lat": 25.062830299999998,
+         "lng": 121.5231295,
+         "distance": 654,
+         "trading_area_id": 66133,
+         "trading_area_distance": 90
+        },
+        {
+         "name": "長春松江路口站",
+         "type": "bus_station",
+         "lat": 25.0550663,
+         "lng": 121.5329267,
+         "distance": 671,
+         "trading_area_id": 66124,
+         "trading_area_distance": 174
+        },
+        {
+         "name": "民權松江路口站",
+         "type": "bus_station",
+         "lat": 25.062193999999998,
+         "lng": 121.533187,
+         "distance": 726,
+         "trading_area_id": 0,
+         "trading_area_distance": 0
+        },
+        {
+         "name": "松江長春路口站",
+         "type": "bus_station",
+         "lat": 25.054174,
+         "lng": 121.532897,
+         "distance": 728,
+         "trading_area_id": 66124,
+         "trading_area_distance": 128
+        },
+        {
+         "name": "南京林森路口站",
+         "type": "bus_station",
+         "lat": 25.0521183,
+         "lng": 121.52499589999998,
+         "distance": 735,
+         "trading_area_id": 0,
+         "trading_area_distance": 0
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "name": "生活",
+     "key": "live",
+     "children": [
+      {
+       "name": "購物",
+       "key": "shop",
+       "children": [
+        {
+         "name": "東爵紅茶",
+         "type": "shopping_mall",
+         "lat": 25.058843,
+         "lng": 121.529637,
+         "distance": 236,
+         "trading_area_id": 0,
+         "trading_area_distance": 0
+        },
+        {
+         "name": "Adult Toys",
+         "type": "shopping_mall",
+         "lat": 25.057261,
+         "lng": 121.525287,
+         "distance": 243,
+         "trading_area_id": 0,
+         "trading_area_distance": 0
+        },
+        {
+         "name": "杰德食品股份有限公司",
+         "type": "shopping_mall",
+         "lat": 25.060202099999998,
+         "lng": 121.5258785,
+         "distance": 253,
+         "trading_area_id": 66133,
+         "trading_area_distance": 491
+        },
+        {
+         "name": "必翔銀髮樂活館 台北店",
+         "type": "shopping_mall",
+         "lat": 25.060792,
+         "lng": 121.527969,
+         "distance": 277,
+         "trading_area_id": 66112,
+         "trading_area_distance": 293
+        },
+        {
+         "name": "Miss Bride彩妝飾品工作室",
+         "type": "shopping_mall",
+         "lat": 25.0601629,
+         "lng": 121.525422,
+         "distance": 280,
+         "trading_area_id": 66112,
+         "trading_area_distance": 323
+        },
+        {
+         "name": "夾樂吧 錦州店",
+         "type": "shopping_mall",
+         "lat": 25.0604488,
+         "lng": 121.52508100000001,
+         "distance": 326,
+         "trading_area_id": 66133,
+         "trading_area_distance": 415
+        },
+        {
+         "name": "健博有限公司",
+         "type": "shopping_mall",
+         "lat": 25.0604636,
+         "lng": 121.5298886,
+         "distance": 346,
+         "trading_area_id": 66112,
+         "trading_area_distance": 455
+        },
+        {
+         "name": "巧憶寶石專櫃",
+         "type": "shopping_mall",
+         "lat": 25.061192,
+         "lng": 121.52532699999999,
+         "distance": 375,
+         "trading_area_id": 66133,
+         "trading_area_distance": 377
+        },
+        {
+         "name": "美安SHOP.COM經銷商",
+         "type": "shopping_mall",
+         "lat": 25.055854,
+         "lng": 121.5243754,
+         "distance": 411,
+         "trading_area_id": 0,
+         "trading_area_distance": 0
+        },
+        {
+         "name": "Roberto Cavalli Store",
+         "type": "shopping_mall",
+         "lat": 25.054524699999998,
+         "lng": 121.52412069999998,
+         "distance": 538,
+         "trading_area_id": 0,
+         "trading_area_distance": 0
+        },
+        {
+         "name": "麗晶精品",
+         "type": "shopping_mall",
+         "lat": 25.054177799999998,
+         "lng": 121.52424399999998,
+         "distance": 562,
+         "trading_area_id": 0,
+         "trading_area_distance": 0
+        },
+        {
+         "name": "MFA訂製花禮",
+         "type": "shopping_mall",
+         "lat": 25.0541721,
+         "lng": 121.52394720000001,
+         "distance": 580,
+         "trading_area_id": 0,
+         "trading_area_distance": 0
+        },
+        {
+         "name": "中山北路晶華欣欣商圈",
+         "type": "shopping_mall",
+         "lat": 25.054076,
+         "lng": 121.522857,
+         "distance": 659,
+         "trading_area_id": 0,
+         "trading_area_distance": 0
+        },
+        {
+         "name": "美安SHOP·COM經銷商",
+         "type": "shopping_mall",
+         "lat": 25.064317799999998,
+         "lng": 121.5280715,
+         "distance": 666,
+         "trading_area_id": 66122,
+         "trading_area_distance": 380
+        },
+        {
+         "name": "SIMON中山店",
+         "type": "shopping_mall",
+         "lat": 25.056337,
+         "lng": 121.52107099999998,
+         "distance": 673,
+         "trading_area_id": 0,
+         "trading_area_distance": 0
+        },
+        {
+         "name": "美安電商加盟輔導處 松江南京",
+         "type": "shopping_mall",
+         "lat": 25.0523039,
+         "lng": 121.5289685,
+         "distance": 694,
+         "trading_area_id": 0,
+         "trading_area_distance": 0
+        },
+        {
+         "name": "Carousell 旋轉拍賣有限公司",
+         "type": "shopping_mall",
+         "lat": 25.051901,
+         "lng": 121.525881,
+         "distance": 735,
+         "trading_area_id": 0,
+         "trading_area_distance": 0
+        },
+        {
+         "name": "農安大廈",
+         "type": "shopping_mall",
+         "lat": 25.0650667,
+         "lng": 121.5267625,
+         "distance": 748,
+         "trading_area_id": 66112,
+         "trading_area_distance": 240
+        },
+        {
+         "name": "BERTON SHOP 赤峰一店",
+         "type": "shopping_mall",
+         "lat": 25.056230199999998,
+         "lng": 121.520007,
+         "distance": 778,
+         "trading_area_id": 0,
+         "trading_area_distance": 0
+        },
+        {
+         "name": "BERTON SHOP 赤峰二店",
+         "type": "shopping_mall",
+         "lat": 25.0561175,
+         "lng": 121.5200331,
+         "distance": 780,
+         "trading_area_id": 0,
+         "trading_area_distance": 0
+        }
+       ]
+      },
+      {
+       "name": "餐飲",
+       "key": "restaurant",
+       "children": [
+        {
+         "name": "心呱坊",
+         "type": "restaurant",
+         "lat": 25.0582131,
+         "lng": 121.5279839,
+         "distance": 66,
+         "trading_area_id": 0,
+         "trading_area_distance": 0
+        },
+        {
+         "name": "富利得利歐式餐坊民生店(諾亞咖啡)",
+         "type": "restaurant",
+         "lat": 25.0577828,
+         "lng": 121.5271726,
+         "distance": 68,
+         "trading_area_id": 0,
+         "trading_area_distance": 0
+        },
+        {
+         "name": "鹹酥杰",
+         "type": "restaurant",
+         "lat": 25.0577899,
+         "lng": 121.527141,
+         "distance": 68,
+         "trading_area_id": 0,
+         "trading_area_distance": 0
+        },
+        {
+         "name": "中泰食府",
+         "type": "restaurant",
+         "lat": 25.057897,
+         "lng": 121.5269126,
+         "distance": 69,
+         "trading_area_id": 0,
+         "trading_area_distance": 0
+        },
+        {
+         "name": "小文刈菜雞",
+         "type": "restaurant",
+         "lat": 25.057875,
+         "lng": 121.5268562,
+         "distance": 75,
+         "trading_area_id": 0,
+         "trading_area_distance": 0
+        },
+        {
+         "name": "釂 JIAO Taipei",
+         "type": "restaurant",
+         "lat": 25.057771199999998,
+         "lng": 121.52700290000001,
+         "distance": 76,
+         "trading_area_id": 0,
+         "trading_area_distance": 0
+        },
+        {
+         "name": "鱻客棧海鮮熱炒",
+         "type": "restaurant",
+         "lat": 25.0578902,
+         "lng": 121.52796190000001,
+         "distance": 81,
+         "trading_area_id": 0,
+         "trading_area_distance": 0
+        },
+        {
+         "name": "回味熱炒小館(統一編號72989237)",
+         "type": "restaurant",
+         "lat": 25.0579088,
+         "lng": 121.5266998,
+         "distance": 84,
+         "trading_area_id": 0,
+         "trading_area_distance": 0
+        },
+        {
+         "name": "賓棧餐廳",
+         "type": "restaurant",
+         "lat": 25.0578371,
+         "lng": 121.5279708,
+         "distance": 86,
+         "trading_area_id": 0,
+         "trading_area_distance": 0
+        },
+        {
+         "name": "東盈機車 早餐店",
+         "type": "restaurant",
+         "lat": 25.0579192,
+         "lng": 121.526642,
+         "distance": 88,
+         "trading_area_id": 0,
+         "trading_area_distance": 0
+        },
+        {
+         "name": "帆",
+         "type": "restaurant",
+         "lat": 25.0591765,
+         "lng": 121.5272231,
+         "distance": 91,
+         "trading_area_id": 66112,
+         "trading_area_distance": 430
+        },
+        {
+         "name": "成都城火鍋店",
+         "type": "restaurant",
+         "lat": 25.0578606,
+         "lng": 121.5281094,
+         "distance": 95,
+         "trading_area_id": 0,
+         "trading_area_distance": 0
+        },
+        {
+         "name": "哈肉燒",
+         "type": "restaurant",
+         "lat": 25.0578394,
+         "lng": 121.5281144,
+         "distance": 97,
+         "trading_area_id": 0,
+         "trading_area_distance": 0
+        },
+        {
+         "name": "吉祥牛肉麵水餃",
+         "type": "restaurant",
+         "lat": 25.057927799999998,
+         "lng": 121.5265288,
+         "distance": 97,
+         "trading_area_id": 0,
+         "trading_area_distance": 0
+        },
+        {
+         "name": "池の米池上便當",
+         "type": "restaurant",
+         "lat": 25.0581753,
+         "lng": 121.52627840000001,
+         "distance": 111,
+         "trading_area_id": 0,
+         "trading_area_distance": 0
+        },
+        {
+         "name": "果然專業便當",
+         "type": "restaurant",
+         "lat": 25.0578217,
+         "lng": 121.528394,
+         "distance": 121,
+         "trading_area_id": 0,
+         "trading_area_distance": 0
+        },
+        {
+         "name": "心動音樂坊",
+         "type": "restaurant",
+         "lat": 25.0576854,
+         "lng": 121.526321,
+         "distance": 130,
+         "trading_area_id": 0,
+         "trading_area_distance": 0
+        },
+        {
+         "name": "米戀池上飯包",
+         "type": "restaurant",
+         "lat": 25.0581883,
+         "lng": 121.5260649,
+         "distance": 132,
+         "trading_area_id": 0,
+         "trading_area_distance": 0
+        },
+        {
+         "name": "煙幕府職人豬排 中山店",
+         "type": "restaurant",
+         "lat": 25.058188299999998,
+         "lng": 121.5260649,
+         "distance": 132,
+         "trading_area_id": 0,
+         "trading_area_distance": 0
+        },
+        {
+         "name": "九一牛肉麵",
+         "type": "restaurant",
+         "lat": 25.0581954,
+         "lng": 121.5260152,
+         "distance": 137,
+         "trading_area_id": 0,
+         "trading_area_distance": 0
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "name": "教育",
+     "key": "education",
+     "children": [
+      {
+       "name": "國小",
+       "key": "primary",
+       "children": [
+        {
+         "name": "臺北市中山區吉林國民小學",
+         "type": "primary_school",
+         "lat": 25.054163799999998,
+         "lng": 121.5292245,
+         "distance": 504,
+         "trading_area_id": 66124,
+         "trading_area_distance": 496
+        },
+        {
+         "name": "臺北市中山區中山國民小學",
+         "type": "primary_school",
+         "lat": 25.0628946,
+         "lng": 121.52647549999999,
+         "distance": 512,
+         "trading_area_id": 66133,
+         "trading_area_distance": 416
+        },
+        {
+         "name": "臺北市中山區長春國民小學",
+         "type": "primary_school",
+         "lat": 25.054890399999998,
+         "lng": 121.5339509,
+         "distance": 769,
+         "trading_area_id": 66124,
+         "trading_area_distance": 105
+        },
+        {
+         "name": "臺北市中山區長安國民小學",
+         "type": "primary_school",
+         "lat": 25.0498254,
+         "lng": 121.5301942,
+         "distance": 992,
+         "trading_area_id": 0,
+         "trading_area_distance": 0
+        },
+        {
+         "name": "臺北市大同區雙蓮國民小學",
+         "type": "primary_school",
+         "lat": 25.060126699999998,
+         "lng": 121.51681710000001,
+         "distance": 1080,
+         "trading_area_id": 0,
+         "trading_area_distance": 0
+        },
+        {
+         "name": "蓬萊國小英語情境中心",
+         "type": "primary_school",
+         "lat": 25.056073400000002,
+         "lng": 121.51661,
+         "distance": 1113,
+         "trading_area_id": 0,
+         "trading_area_distance": 0
+        },
+        {
+         "name": "臺北市大同區蓬萊國民小學",
+         "type": "primary_school",
+         "lat": 25.056326499999997,
+         "lng": 121.5163712,
+         "distance": 1130,
+         "trading_area_id": 0,
+         "trading_area_distance": 0
+        },
+        {
+         "name": "日新國小日新旺台樓",
+         "type": "primary_school",
+         "lat": 25.0535574,
+         "lng": 121.51746700000001,
+         "distance": 1131,
+         "trading_area_id": 0,
+         "trading_area_distance": 0
+        },
+        {
+         "name": "蓬萊國小演藝廳",
+         "type": "primary_school",
+         "lat": 25.056622899999997,
+         "lng": 121.5159214,
+         "distance": 1169,
+         "trading_area_id": 0,
+         "trading_area_distance": 0
+        },
+        {
+         "name": "臺北市大同區日新國民小學",
+         "type": "primary_school",
+         "lat": 25.054404100000003,
+         "lng": 121.5164821,
+         "distance": 1181,
+         "trading_area_id": 0,
+         "trading_area_distance": 0
+        },
+        {
+         "name": "臺北市大同區大同國民小學",
+         "type": "primary_school",
+         "lat": 25.0648965,
+         "lng": 121.51624729999999,
+         "distance": 1334,
+         "trading_area_id": 0,
+         "trading_area_distance": 0
+        },
+        {
+         "name": "臺北市大同區大同國民小學圖書館",
+         "type": "primary_school",
+         "lat": 25.0648724,
+         "lng": 121.51613959999999,
+         "distance": 1342,
+         "trading_area_id": 0,
+         "trading_area_distance": 0
+        },
+        {
+         "name": "臺北市中山區中正國民小學",
+         "type": "primary_school",
+         "lat": 25.0506621,
+         "lng": 121.53937080000001,
+         "distance": 1483,
+         "trading_area_id": 0,
+         "trading_area_distance": 0
+        }
+       ]
+      },
+      {
+       "name": "國中",
+       "key": "secondary",
+       "children": [
+        {
+         "name": "臺北市立新興國民中學",
+         "type": "secondary_school",
+         "lat": 25.062037999999998,
+         "lng": 121.52633859999999,
+         "distance": 421,
+         "trading_area_id": 66133,
+         "trading_area_distance": 423
+        },
+        {
+         "name": "成淵高中天臺",
+         "type": "secondary_school",
+         "lat": 25.0614814,
+         "lng": 121.5194646,
+         "distance": 868,
+         "trading_area_id": 66133,
+         "trading_area_distance": 353
+        },
+        {
+         "name": "臺北市立大同高中國中部",
+         "type": "secondary_school",
+         "lat": 25.0550217,
+         "lng": 121.5352723,
+         "distance": 880,
+         "trading_area_id": 66124,
+         "trading_area_distance": 164
+        },
+        {
+         "name": "臺北市立大同高級中學",
+         "type": "secondary_school",
+         "lat": 25.055021699999998,
+         "lng": 121.5352723,
+         "distance": 880,
+         "trading_area_id": 66124,
+         "trading_area_distance": 163
+        },
+        {
+         "name": "臺北市立成淵高級中學",
+         "type": "secondary_school",
+         "lat": 25.0613726,
+         "lng": 121.51878169999999,
+         "distance": 927,
+         "trading_area_id": 66133,
+         "trading_area_distance": 417
+        },
+        {
+         "name": "台北市私立大同高級中學",
+         "type": "secondary_school",
+         "lat": 25.066021199999998,
+         "lng": 121.52052510000001,
+         "distance": 1095,
+         "trading_area_id": 66133,
+         "trading_area_distance": 358
+        },
+        {
+         "name": "臺北市立建成國民中學",
+         "type": "secondary_school",
+         "lat": 25.051630799999998,
+         "lng": 121.5186507,
+         "distance": 1154,
+         "trading_area_id": 66109,
+         "trading_area_distance": 430
+        },
+        {
+         "name": "臺北市私立靜修高級中學",
+         "type": "secondary_school",
+         "lat": 25.057931,
+         "lng": 121.5154866,
+         "distance": 1197,
+         "trading_area_id": 0,
+         "trading_area_distance": 0
+        },
+        {
+         "name": "大曜文理学堂小學國中高中",
+         "type": "secondary_school",
+         "lat": 25.0652336,
+         "lng": 121.5181066,
+         "distance": 1205,
+         "trading_area_id": 66133,
+         "trading_area_distance": 481
+        },
+        {
+         "name": "臺北市立中山女子高級中學",
+         "type": "secondary_school",
+         "lat": 25.0486787,
+         "lng": 121.53710509999999,
+         "distance": 1458,
+         "trading_area_id": 0,
+         "trading_area_distance": 0
+        },
+        {
+         "name": "臺北市立民權國中",
+         "type": "secondary_school",
+         "lat": 25.0637538,
+         "lng": 121.51386959999999,
+         "distance": 1485,
+         "trading_area_id": 0,
+         "trading_area_distance": 0
+        }
+       ]
+      },
+      {
+       "name": "大學",
+       "key": "university",
+       "children": [
+        {
+         "name": "台北大學民生校區",
+         "type": "university",
+         "lat": 25.0580554,
+         "lng": 121.5255237,
+         "distance": 189,
+         "trading_area_id": 0,
+         "trading_area_distance": 0
+        },
+        {
+         "name": "明道大學",
+         "type": "university",
+         "lat": 25.05458,
+         "lng": 121.533823,
+         "distance": 776,
+         "trading_area_id": 66124,
+         "trading_area_distance": 77
+        },
+        {
+         "name": "中山社區大學",
+         "type": "university",
+         "lat": 25.065801999999998,
+         "lng": 121.52863269999999,
+         "distance": 837,
+         "trading_area_id": 66122,
+         "trading_area_distance": 443
+        },
+        {
+         "name": "國立臺北大學建國校區",
+         "type": "university",
+         "lat": 25.0564779,
+         "lng": 121.5374576,
+         "distance": 1039,
+         "trading_area_id": 66124,
+         "trading_area_distance": 436
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "service": {
+   "title": "租住與設備",
+   "key": "service",
+   "active": 1,
+   "facility": [
+    {
+     "key": "fridge",
+     "active": 0,
+     "name": "冰箱"
+    },
+    {
+     "key": "washer",
+     "active": 1,
+     "name": "洗衣機"
+    },
+    {
+     "key": "tv",
+     "active": 0,
+     "name": "電視"
+    },
+    {
+     "key": "cold",
+     "active": 1,
+     "name": "冷氣"
+    },
+    {
+     "key": "heater",
+     "active": 1,
+     "name": "熱水器"
+    },
+    {
+     "key": "bed",
+     "active": 0,
+     "name": "床"
+    },
+    {
+     "key": "closet",
+     "active": 0,
+     "name": "衣櫃"
+    },
+    {
+     "key": "fourth",
+     "active": 0,
+     "name": "第四台"
+    },
+    {
+     "key": "net",
+     "active": 0,
+     "name": "網路"
+    },
+    {
+     "key": "gas",
+     "active": 1,
+     "name": "天然瓦斯"
+    },
+    {
+     "key": "sofa",
+     "active": 0,
+     "name": "沙發"
+    },
+    {
+     "key": "table_chairs",
+     "active": 0,
+     "name": "桌椅"
+    },
+    {
+     "key": "balcony",
+     "active": 1,
+     "name": "2陽台"
+    },
+    {
+     "key": "lift",
+     "active": 1,
+     "name": "電梯"
+    },
+    {
+     "key": "park",
+     "active": 0,
+     "name": "車位"
+    }
+   ],
+   "descData": [
+    {
+     "label": "最短租期",
+     "value": "一年"
+    },
+    {
+     "label": "身份要求",
+     "value": "學生、上班族、家庭"
+    },
+    {
+     "label": "可遷入日",
+     "value": "可隨時遷入"
+    },
+    {
+     "label": "養寵物",
+     "value": "不可養寵物"
+    },
+    {
+     "label": "開伙",
+     "value": "可開伙"
+    }
+   ]
+  },
+  "preference": {
+   "title": "優選理由",
+   "active": 0,
+   "footnote": "",
+   "data": []
+  },
+  "remark": {
+   "title": "屋況介紹",
+   "key": "remark",
+   "active": 1,
+   "content": "<p dir=\"auto\" style=\"text-align: start;\"><span style=\"font-size: 18px; background-color: yellow;\">☎️<strong>歡迎來電詢問0900-000-000&nbsp;某小姐</strong>☎️</span></p><p dir=\"auto\" style=\"text-align: start;\"><span style=\"font-size: 18px; background-color: yellow;\"><strong>📲也可透過line（已移除）📲</strong></span></p><p dir=\"auto\" style=\"text-align: start;\"></p><p dir=\"auto\" style=\"text-align: start;\"><span style=\"font-size: 18px;\"><strong>【租屋流程,就這麼簡單】</strong></span></p><p dir=\"auto\" style=\"text-align: start;\"><span style=\"font-size: 18px;\"><strong>Step(1)&nbsp;→&nbsp;加Line（已移除）</strong></span></p><p dir=\"auto\" style=\"text-align: start;\"><span style=\"font-size: 18px;\"><strong>Step(2)&nbsp;→&nbsp;帶看房屋,&nbsp;如有意承租</strong></span></p><p dir=\"auto\" style=\"text-align: start;\"><span style=\"font-size: 18px;\"><strong>Step(3)&nbsp;→&nbsp;現場確認好各項條件</strong></span></p><p dir=\"auto\" style=\"text-align: start;\"><span style=\"font-size: 18px;\"><strong>Step(4)&nbsp;→&nbsp;收取租屋訂金</strong></span></p><p dir=\"auto\" style=\"text-align: start;\"><span style=\"font-size: 18px;\"><strong>Step(5)&nbsp;→&nbsp;訂定簽約日期</strong></span></p><p dir=\"auto\" style=\"text-align: start;\"><span style=\"font-size: 18px;\"><strong>★★★圓滿成交★★★</strong></span></p><p dir=\"auto\" style=\"text-align: start;\"><span style=\"font-size: 18px;\"><strong>✨帶看不收費，成交收取服務費✨</strong></span></p><p dir=\"auto\" style=\"text-align: start;\"></p><p dir=\"auto\" style=\"text-align: start;\"><span style=\"font-size: 18px;\">===【好宅包租代管】===</span></p><p dir=\"auto\" style=\"text-align: start;\"><span style=\"font-size: 18px;\">|&nbsp;找好宅。住好宅&nbsp;|</span></p><p dir=\"auto\" style=\"text-align: start;\"><span style=\"font-size: 18px;\">好宅用心經營每一種住宅</span></p><p dir=\"auto\" style=\"text-align: start;\"><span style=\"font-size: 18px;\">好宅包租/代管/代租/資產活化</span></p><p dir=\"auto\" style=\"text-align: start;\"><span style=\"font-size: 18px;\">============================</span></p><p dir=\"auto\" style=\"text-align: start;\"><span style=\"font-size: 18px;\">【禾豐好宅管理顧問有限公司】</span></p><p dir=\"auto\" style=\"text-align: start;\"><span style=\"font-size: 18px;\">台北市中山區南京東路三段197號7樓</span></p><p dir=\"auto\" style=\"text-align: start;\"><span style=\"font-size: 18px;\">經紀人證號（000）北市經證字第00000號</span></p><p dir=\"auto\" style=\"text-align: start;\"><span style=\"font-size: 18px;\">不動產營業員(000)登字第000000號</span></p><p dir=\"auto\"><br></p>\r\n附近有便利商店、公園綠地、學校、醫療機構。"
+  },
+  "houseDetail": {
+   "title": "房屋詳情",
+   "key": "houseDetail",
+   "active": 1
+  },
+  "costData": {
+   "title": "房屋價格",
+   "active": 1,
+   "data": [
+    {
+     "name": "租金",
+     "value": "35,000元/月",
+     "key": "rentPrice"
+    },
+    {
+     "name": "押金",
+     "value": "面議",
+     "key": "deposit"
+    },
+    {
+     "name": "服務費",
+     "value": "收取服務費",
+     "key": "serviceFee"
+    },
+    {
+     "name": "管理費",
+     "value": "3,035元/月",
+     "key": "manageprice"
+    }
+   ]
+  },
+  "infoData": {
+   "title": "基礎資料",
+   "active": 1,
+   "data": [
+    {
+     "name": "產權登記",
+     "value": "房屋已辦產權登記",
+     "key": "hasCertificate",
+     "alias": "",
+     "cate": 1
+    },
+    {
+     "name": "法定用途",
+     "value": "住家用",
+     "key": "purpose",
+     "alias": "",
+     "cate": 2
+    },
+    {
+     "name": "可使用面積",
+     "value": "15坪",
+     "key": "area",
+     "alias": "",
+     "cate": 1
+    },
+    {
+     "name": "建物面積",
+     "value": "7.92坪",
+     "key": "buildArea",
+     "alias": "(不含公設)",
+     "cate": 2
+    },
+    {
+     "name": "屋齡",
+     "value": "-",
+     "key": "age",
+     "alias": "",
+     "cate": 2
+    },
+    {
+     "name": "電梯",
+     "value": "有",
+     "key": "lift",
+     "alias": "",
+     "cate": 1
+    },
+    {
+     "name": "裝潢程度",
+     "value": "高檔裝潢",
+     "key": "decorate",
+     "alias": "",
+     "cate": 2
+    },
+    {
+     "name": "陽台",
+     "value": "2陽台",
+     "key": "balcony",
+     "alias": "",
+     "cate": 1
+    },
+    {
+     "name": "裝潢時間",
+     "value": "一年內",
+     "key": "decorate_time",
+     "alias": "",
+     "cate": 2
+    },
+    {
+     "name": "其他特色",
+     "value": "近捷運、有電梯、隨時可遷入、可開伙",
+     "key": "tags",
+     "alias": "",
+     "cate": 2
+    }
+   ],
+   "hasCertificate": 2
+  },
+  "questionData": {
+   "title": "房屋問答",
+   "key": "question",
+   "active": 1
+  },
+  "linkInfo": {
+   "avatar": "（已移除）",
+   "chargeTxt": "$: 仲介, 收服務費",
+   "name": "（已移除）",
+   "role": 3,
+   "roleName": "仲介",
+   "roleTxt": "經紀業: 禾豐好宅管理顧問有限公司",
+   "certificateStatus": 2,
+   "certificateTxt": "（已移除）",
+   "line": "",
+   "imUid": 3191230,
+   "imName": "（已移除）",
+   "isTransferTel": 0,
+   "mobile": "（已移除）",
+   "phone": "",
+   "uid": 3191230,
+   "warnmsg": 0,
+   "tips": "有1人正在查看此房屋",
+   "shopVolume": 5,
+   "shopStatus": 2,
+   "shopId": 34311,
+   "rentNum": 5,
+   "saleNum": 0,
+   "skillCases": [],
+   "skillWork": [
+    "社區住宅"
+   ],
+   "isAgent": 0,
+   "isGoldAgent": 0,
+   "labelInfo": [
+    "在租物件5筆",
+    "熟悉社區·行業深耕6年"
+   ],
+   "isServiceFee": 1,
+   "isrecmoney": "收服務費"
+  },
+  "favData": {
+   "thumb": "https://img1.591.com.tw/house/2026/04/08/177562757742033909.jpg!190x150.water2.jpg",
+   "title": "【好宅租管】阿曼風雅",
+   "layout": "1房1廳1衛",
+   "address": "台北市中山區民生東路一段70巷",
+   "price": 35000,
+   "area": 15,
+   "kindTxt": "整層住家",
+   "posttime": 1782921890,
+   "count": 13,
+   "mvip": 0,
+   "mrecom": 0,
+   "socialHouse": "0",
+   "other": {
+    "icon": "metro",
+    "desc": "距中山國小站492公尺"
+   }
+  },
+  "gtm_detail_data": {
+   "item_id": "R21558831",
+   "item_name": "【好宅租管】阿曼風雅",
+   "region_name": "台北市",
+   "section_name": "中山區",
+   "kind_name": "整層住家",
+   "price_name": 35000,
+   "shape_name": "電梯大樓",
+   "layout_name": 1,
+   "area_name": 15,
+   "floor_name": "8F",
+   "facility_name": "洗衣機,冷氣,熱水器,天然瓦斯,2陽台,電梯",
+   "label_name": "近捷運,有電梯,隨時可遷入,可開伙",
+   "notice_name": "",
+   "life_name": "",
+   "fitment_name": "",
+   "house_age_name": "",
+   "direction_name": ""
+  },
+  "otherInfo": {
+   "decorate": 4,
+   "decorate_time": 2,
+   "decorateDesc": "一年內 高檔裝潢"
+  },
+  "meta": {
+   "title": "{{title}} - 591租屋網",
+   "keywords": "{{title}},台北市中山區整層住家出租,591租屋網",
+   "description": "台北市中山區整層住家出租：租金?元/月，面積?坪，位於民生東路一段70巷，更多出租詳情，就上591租屋網！",
+   "ogimage": "https://img2.591.com.tw/house/2026/04/08/177562757742033909.jpg!730x460.water2.jpg"
+  },
+  "extra_fee_text": "另有額外費用3035元/月",
+  "rent_calculation_data": {
+   "rent_price_text": "35,000元/月",
+   "rent_price": 35000,
+   "deposit": "面議",
+   "service_fee": "收取服務費",
+   "carport_price": 0,
+   "carport_price_text": "無車位",
+   "price_has_carport": false,
+   "water_fee": 0,
+   "water_fee_type": "",
+   "has_water_fee_custom": true,
+   "electric_fee_type": "",
+   "electric_fee": 0,
+   "has_electric_fee_custom": true,
+   "manage_fee": 3035,
+   "manage_fee_text": "3,035元/月",
+   "has_manage_fee_custom": false,
+   "price_contain_text": "",
+   "one_time_expenditure": "0",
+   "one_time_expenditure_tip": "未包含押金、服務費"
+  }
+ }
+}
